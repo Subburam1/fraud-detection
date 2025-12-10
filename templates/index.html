@@ -1,0 +1,405 @@
+{% extends "base.html" %}
+
+{% block title %}Upload Dataset - Ad Click Fraud Detection{% endblock %}
+
+{% block head %}
+<style>
+    :root {
+        --primary-blue: #1e3a8a;
+        --secondary-blue: #3b82f6;
+        --accent-green: #10b981;
+        --light-blue: #dbeafe;
+        --dark-blue: #0f172a;
+    }
+    
+    body {
+        background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        min-height: 100vh;
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+    
+    .upload-container {
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        border-radius: 20px;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+        padding: 2.5rem;
+        max-width: 600px;
+        width: 90%;
+        margin: 3rem auto;
+        position: relative;
+        z-index: 2;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        animation: fadeInUp 0.8s ease-out;
+        transition: all 0.3s ease;
+    }
+    
+    .upload-container:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+    }
+    
+    .page-heading {
+        text-align: center;
+        color: var(--dark-blue);
+        margin-bottom: 2rem;
+        font-weight: 700;
+        font-size: 2.2rem;
+        position: relative;
+        animation: fadeInDown 0.8s ease-out;
+    }
+    
+    .page-heading::after {
+        content: '';
+        display: block;
+        width: 80px;
+        height: 4px;
+        background: linear-gradient(to right, var(--primary-blue), var(--accent-green));
+        margin: 15px auto 0;
+        border-radius: 2px;
+    }
+    
+    .file-input-wrapper {
+        position: relative;
+        margin-bottom: 1.5rem;
+        animation: fadeIn 1s ease-out 0.3s both;
+    }
+    
+    .file-input-wrapper input[type="file"] {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        cursor: pointer;
+        z-index: 2;
+    }
+    
+    .file-input-label {
+        display: block;
+        padding: 1.5rem;
+        background: linear-gradient(to right, var(--light-blue), #eff6ff);
+        border: 2px dashed var(--secondary-blue);
+        border-radius: 12px;
+        text-align: center;
+        color: var(--dark-blue);
+        font-weight: 500;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .file-input-label:hover {
+        background: linear-gradient(to right, #eff6ff, var(--light-blue));
+        border-color: var(--primary-blue);
+        transform: scale(1.02);
+    }
+    
+    .file-input-label i {
+        font-size: 2.5rem;
+        color: var(--secondary-blue);
+        margin-bottom: 1rem;
+        display: block;
+    }
+    
+    .submit-button {
+        background: linear-gradient(to right, var(--primary-blue), var(--secondary-blue));
+        color: white;
+        border: none;
+        padding: 1rem 2rem;
+        font-size: 1.1rem;
+        font-weight: 600;
+        border-radius: 50px;
+        width: 100%;
+        cursor: pointer;
+        transition: all 0.4s ease;
+        box-shadow: 0 8px 20px rgba(30, 58, 138, 0.3);
+        position: relative;
+        overflow: hidden;
+        animation: fadeIn 1s ease-out 0.6s both;
+    }
+    
+    .submit-button:hover {
+        transform: translateY(-5px) scale(1.03);
+        box-shadow: 0 12px 25px rgba(30, 58, 138, 0.4);
+        background: linear-gradient(to right, var(--secondary-blue), var(--primary-blue));
+    }
+    
+    .submit-button:active {
+        transform: translateY(0) scale(0.98);
+    }
+    
+    .submit-button::after {
+        content: '';
+        position: absolute;
+        top: -50%;
+        left: -60%;
+        width: 20px;
+        height: 200%;
+        background: rgba(255, 255, 255, 0.3);
+        transform: rotate(30deg);
+        transition: all 0.6s ease;
+    }
+    
+    .submit-button:hover::after {
+        left: 120%;
+    }
+    
+    .instructions {
+        text-align: center;
+        color: #64748b;
+        font-size: 0.9rem;
+        margin-top: 1rem;
+        animation: fadeIn 1s ease-out 0.9s both;
+    }
+    
+    .processing-indicator {
+        text-align: center;
+        padding: 2rem;
+        display: none;
+    }
+    
+    .spinner {
+        width: 50px;
+        height: 50px;
+        border: 5px solid rgba(30, 58, 138, 0.2);
+        border-top: 5px solid var(--primary-blue);
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+        margin: 0 auto 1.5rem;
+    }
+    
+    /* Floating background elements */
+    .floating-element {
+        position: absolute;
+        border-radius: 50%;
+        background: rgba(59, 130, 246, 0.1);
+        z-index: 1;
+    }
+    
+    .floating-1 {
+        width: 200px;
+        height: 200px;
+        top: 10%;
+        left: 5%;
+        animation: float 12s ease-in-out infinite;
+    }
+    
+    .floating-2 {
+        width: 150px;
+        height: 150px;
+        bottom: 15%;
+        right: 10%;
+        animation: float 15s ease-in-out infinite reverse;
+    }
+    
+    .floating-3 {
+        width: 100px;
+        height: 100px;
+        top: 40%;
+        right: 20%;
+        animation: float 10s ease-in-out infinite;
+    }
+    
+    .floating-4 {
+        width: 80px;
+        height: 80px;
+        bottom: 30%;
+        left: 15%;
+        animation: float 14s ease-in-out infinite reverse;
+    }
+    
+    /* Animations */
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+        }
+        to {
+            opacity: 1;
+        }
+    }
+    
+    @keyframes fadeInDown {
+        from {
+            opacity: 0;
+            transform: translateY(-30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    @keyframes float {
+        0% {
+            transform: translate(0, 0) rotate(0deg);
+        }
+        50% {
+            transform: translate(20px, 20px) rotate(180deg);
+        }
+        100% {
+            transform: translate(0, 0) rotate(360deg);
+        }
+    }
+    
+    @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+    }
+    
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+        .upload-container {
+            padding: 1.5rem;
+            margin: 2rem auto;
+        }
+        
+        .page-heading {
+            font-size: 1.8rem;
+        }
+        
+        .file-input-label {
+            padding: 1rem;
+        }
+        
+        .submit-button {
+            padding: 0.9rem 1.5rem;
+            font-size: 1rem;
+        }
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<!-- Floating background elements -->
+<div class="floating-element floating-1"></div>
+<div class="floating-element floating-2"></div>
+<div class="floating-element floating-3"></div>
+<div class="floating-element floating-4"></div>
+
+<div class="upload-container">
+    <h1 class="page-heading">Upload Clickstream Dataset</h1>
+    
+    <form id="upload-form" enctype="multipart/form-data">
+        <div class="file-input-wrapper">
+            <input class="form-control" type="file" id="dataset-file" name="file" accept=".csv,.json" required>
+            <label class="file-input-label" for="dataset-file">
+                <i class="fas fa-cloud-upload-alt"></i>
+                <span>Choose a CSV or JSON file</span>
+                <br>
+                <small>(Click or drag file here)</small>
+            </label>
+        </div>
+        
+        <button type="submit" class="submit-button">
+            <i class="fas fa-paper-plane me-2"></i>Process Dataset
+        </button>
+        
+        <p class="instructions">
+            Supported formats: .csv, .json<br>
+            Required columns: user_id, ip_address, device_type, ad_id, click_timestamp, click_duration_sec, number_of_clicks_last_1_hour, location, browser_agent, referrer_domain
+        </p>
+    </form>
+    
+    <div id="processing-indicator" class="processing-indicator">
+        <div class="spinner"></div>
+        <p>Processing dataset with PySpark... This may take a moment.</p>
+    </div>
+</div>
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card border-0 shadow-sm">
+                <div class="card-header bg-white border-0">
+                    <h5 class="mb-0"><i class="fas fa-question-circle text-primary me-2"></i> How It Works</h5>
+                </div>
+                <div class="card-body">
+                    <ol>
+                        <li>Upload your clickstream dataset in CSV or JSON format</li>
+                        <li>Our PySpark engine analyzes the data using fraud detection algorithms</li>
+                        <li>Results are classified into REAL, SUSPICIOUS, or FRAUD categories</li>
+                        <li>View detailed results with visualizations and statistics</li>
+                        <li>Access Spark Web UI to monitor processing jobs in real-time</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+$(document).ready(function() {
+    $('#upload-form').on('submit', function(e) {
+        e.preventDefault();
+        
+        var fileInput = $('#dataset-file')[0];
+        if (fileInput.files.length === 0) {
+            alert('Please select a file to upload.');
+            return;
+        }
+        
+        var formData = new FormData(this);
+        $('.submit-button').prop('disabled', true);
+        $('#processing-indicator').show();
+        $('.upload-container').addClass('processing');
+        
+        $.ajax({
+            url: '/upload',
+            type: 'POST',
+            data: formData,
+            processData: false,
+            contentType: false,
+            success: function(response) {
+                if (response.success) {
+                    window.location.href = '/results/' + response.result_file;
+                } else {
+                    alert('Error: ' + response.error);
+                    $('.submit-button').prop('disabled', false);
+                    $('#processing-indicator').hide();
+                    $('.upload-container').removeClass('processing');
+                }
+            },
+            error: function(xhr, status, error) {
+                alert('Upload failed: ' + error);
+                $('.submit-button').prop('disabled', false);
+                $('#processing-indicator').hide();
+                $('.upload-container').removeClass('processing');
+            }
+        });
+    });
+    
+    // File input change event to show file name
+    $('#dataset-file').on('change', function() {
+        var fileName = $(this).val().split('\\').pop();
+        if (fileName) {
+            $('.file-input-label span').text(fileName);
+        } else {
+            $('.file-input-label span').text('Choose a CSV or JSON file');
+        }
+    });
+    
+    $('#spark-ui-link').on('click', function(e) {
+        e.preventDefault();
+        window.open('/spark-ui', '_blank');
+    });
+});
+</script>
+{% endblock %}

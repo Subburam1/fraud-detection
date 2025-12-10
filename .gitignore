@@ -1,0 +1,24 @@
+# Python virtual environment
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# If virtual environment is inside project subfolders
+*/venv/
+*/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE / editor settings (optional but common)
+.vscode/
+.idea/
+
+# macOS / Windows junk files (optional)
+.DS_Store
+Thumbs.db

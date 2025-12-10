@@ -1,0 +1,1001 @@
+user_id,ip_address,device_type,ad_id,click_timestamp,click_duration_sec,number_of_clicks_last_1_hour,location,browser_agent,referrer_domain
+user_37547,192.168.234.178,Desktop,ad_3624,2025-11-27T04:59:43.253186,55,4,New York,Firefox,google.com
+user_53698,192.168.120.72,Tablet,ad_8861,2025-11-26T21:05:43.253186,38,11,Mumbai,Chrome,google.com
+user_17279,192.168.82.143,Mobile,ad_2161,2025-11-27T01:44:43.253186,63,33,Singapore,Safari,facebook.com
+user_96318,192.168.106.98,Mobile,ad_4086,2025-11-26T14:24:43.253186,94,6,Berlin,Firefox,google.com
+user_18744,192.168.115.244,Desktop,ad_1093,2025-11-26T16:35:43.253186,63,35,New York,Firefox,linkedin.com
+user_48455,192.168.132.40,Desktop,ad_5304,2025-11-26T22:18:43.253186,57,9,Tokyo,Safari,facebook.com
+user_21840,192.168.179.60,Tablet,ad_7607,2025-11-27T09:18:43.253186,34,3,New York,Safari,twitter.com
+user_81932,192.168.104.108,Mobile,ad_9590,2025-11-26T17:29:43.253186,69,20,Singapore,Edge,twitter.com
+user_4080,192.168.131.150,Mobile,ad_4320,2025-11-27T05:32:43.253186,1,27,Tokyo,Edge,facebook.com
+user_26190,192.168.130.10,Tablet,ad_9808,2025-11-26T21:39:43.253186,90,50,Berlin,Chrome,twitter.com
+user_45940,192.168.114.230,Mobile,ad_6929,2025-11-27T03:16:43.253186,119,36,New York,Edge,linkedin.com
+user_13144,192.168.237.208,Tablet,ad_8554,2025-11-26T21:27:43.253186,5,36,Tokyo,Chrome,twitter.com
+user_45547,192.168.140.2,Desktop,ad_9280,2025-11-26T18:48:43.253186,63,41,New York,Firefox,twitter.com
+user_94046,192.168.189.239,Desktop,ad_7684,2025-11-26T13:13:43.253186,84,43,London,Safari,direct
+user_24104,192.168.233.188,Mobile,ad_5092,2025-11-26T11:29:43.253186,48,7,Sydney,Chrome,google.com
+user_57596,192.168.177.248,Desktop,ad_4085,2025-11-26T23:01:43.253186,18,42,Sydney,Firefox,twitter.com
+user_26769,192.168.14.216,Mobile,ad_4663,2025-11-27T04:06:43.253186,35,32,Singapore,Edge,twitter.com
+user_62570,192.168.67.87,Tablet,ad_9701,2025-11-27T09:34:43.253186,84,40,Mumbai,Edge,twitter.com
+user_31581,192.168.80.74,Tablet,ad_3033,2025-11-26T19:26:43.253186,53,39,London,Firefox,facebook.com
+user_85095,192.168.127.204,Mobile,ad_3351,2025-11-27T02:57:43.253186,27,25,Sydney,Chrome,direct
+user_69639,192.168.36.231,Tablet,ad_9496,2025-11-26T11:23:43.253186,94,46,New York,Firefox,linkedin.com
+user_88173,192.168.127.223,Desktop,ad_8773,2025-11-26T13:46:43.253186,87,16,London,Chrome,facebook.com
+user_48898,192.168.131.116,Desktop,ad_5679,2025-11-27T00:06:43.253186,119,42,Berlin,Safari,facebook.com
+user_33680,192.168.190.165,Desktop,ad_5491,2025-11-27T08:57:43.253186,50,42,Tokyo,Edge,direct
+user_34143,192.168.85.120,Tablet,ad_8236,2025-11-26T20:06:43.253186,33,32,Singapore,Safari,google.com
+user_94829,192.168.18.14,Mobile,ad_6377,2025-11-26T17:58:43.253186,95,36,Paris,Safari,google.com
+user_63858,192.168.141.88,Tablet,ad_8403,2025-11-26T11:23:43.253186,117,3,Sydney,Safari,facebook.com
+user_42136,192.168.48.194,Desktop,ad_4153,2025-11-26T22:59:43.253186,88,41,Tokyo,Edge,twitter.com
+user_39433,192.168.0.80,Desktop,ad_1620,2025-11-27T08:58:43.253186,39,21,Sydney,Chrome,twitter.com
+user_39225,192.168.143.199,Desktop,ad_4942,2025-11-27T05:10:43.253186,65,48,New York,Edge,twitter.com
+user_6405,192.168.5.246,Desktop,ad_4263,2025-11-26T23:28:43.253186,86,40,Sydney,Safari,google.com
+user_39597,192.168.102.245,Desktop,ad_8734,2025-11-27T10:13:43.253186,2,11,Sydney,Edge,google.com
+user_31935,192.168.65.218,Mobile,ad_9578,2025-11-26T23:05:43.253186,81,3,New York,Safari,facebook.com
+user_11072,192.168.18.218,Tablet,ad_4767,2025-11-27T04:03:43.253186,101,17,New York,Safari,google.com
+user_80952,192.168.95.123,Tablet,ad_6743,2025-11-27T04:59:43.253186,70,50,New York,Safari,linkedin.com
+user_80564,192.168.253.177,Tablet,ad_484,2025-11-26T12:39:43.253186,38,30,Singapore,Chrome,twitter.com
+user_70592,192.168.235.107,Desktop,ad_4193,2025-11-26T12:28:43.253186,82,14,Berlin,Firefox,linkedin.com
+user_2331,192.168.234.62,Desktop,ad_4591,2025-11-26T17:24:43.253186,19,10,Mumbai,Edge,linkedin.com
+user_63385,192.168.116.183,Mobile,ad_910,2025-11-27T01:01:43.253186,9,49,New York,Edge,facebook.com
+user_36320,192.168.24.175,Mobile,ad_161,2025-11-26T22:55:43.253186,3,36,Mumbai,Chrome,facebook.com
+user_23973,192.168.63.141,Desktop,ad_4649,2025-11-26T14:04:43.253186,46,10,Berlin,Firefox,linkedin.com
+user_31877,192.168.109.234,Mobile,ad_8868,2025-11-26T11:43:43.253186,19,7,London,Safari,google.com
+user_81562,192.168.80.200,Desktop,ad_9152,2025-11-27T02:40:43.253186,51,2,Sydney,Edge,facebook.com
+user_91492,192.168.214.8,Tablet,ad_2635,2025-11-26T21:05:43.254273,43,30,Tokyo,Firefox,twitter.com
+user_7023,192.168.154.133,Tablet,ad_6426,2025-11-26T20:28:43.254273,118,39,Berlin,Safari,google.com
+user_76028,192.168.58.212,Mobile,ad_1434,2025-11-26T13:16:43.254273,84,23,Paris,Edge,twitter.com
+user_94962,192.168.85.58,Tablet,ad_7694,2025-11-27T00:23:43.254273,57,48,Singapore,Safari,twitter.com
+user_41578,192.168.191.188,Tablet,ad_235,2025-11-27T09:47:43.254273,35,48,Paris,Firefox,direct
+user_60252,192.168.115.126,Mobile,ad_2363,2025-11-26T12:38:43.254273,83,45,London,Firefox,linkedin.com
+user_61428,192.168.95.121,Desktop,ad_9785,2025-11-27T03:34:43.254273,72,5,London,Firefox,facebook.com
+user_18806,192.168.62.12,Desktop,ad_148,2025-11-26T22:39:43.254273,110,40,Tokyo,Chrome,direct
+user_73524,192.168.164.69,Mobile,ad_7355,2025-11-27T07:09:43.254273,117,48,Berlin,Safari,google.com
+user_25316,192.168.148.43,Mobile,ad_7123,2025-11-27T09:53:43.254273,63,35,Paris,Edge,direct
+user_37757,192.168.69.148,Desktop,ad_4863,2025-11-27T01:17:43.254273,65,14,Berlin,Edge,linkedin.com
+user_81959,192.168.57.164,Tablet,ad_1903,2025-11-27T05:50:43.254273,54,41,Mumbai,Safari,facebook.com
+user_26966,192.168.24.125,Tablet,ad_498,2025-11-26T16:28:43.254273,13,48,Paris,Edge,google.com
+user_11185,192.168.157.27,Desktop,ad_5627,2025-11-27T06:19:43.254273,114,45,Berlin,Edge,linkedin.com
+user_49216,192.168.196.43,Mobile,ad_1274,2025-11-26T10:41:43.254273,28,3,Tokyo,Chrome,linkedin.com
+user_50050,192.168.53.120,Mobile,ad_7138,2025-11-26T16:50:43.254273,81,45,Singapore,Chrome,twitter.com
+user_49289,192.168.52.52,Desktop,ad_292,2025-11-26T18:39:43.254273,61,5,Singapore,Safari,facebook.com
+user_12040,192.168.146.249,Tablet,ad_1176,2025-11-26T18:01:43.254273,5,2,Tokyo,Edge,facebook.com
+user_61291,192.168.240.254,Tablet,ad_7428,2025-11-27T04:06:43.254273,92,28,Berlin,Firefox,linkedin.com
+user_60790,192.168.107.72,Tablet,ad_4726,2025-11-27T07:37:43.254273,68,34,Paris,Edge,twitter.com
+user_66308,192.168.221.125,Desktop,ad_5267,2025-11-26T12:21:43.254273,41,11,Paris,Edge,linkedin.com
+user_77195,192.168.107.247,Mobile,ad_437,2025-11-26T12:09:43.254273,28,47,Sydney,Edge,direct
+user_93449,192.168.57.22,Tablet,ad_4820,2025-11-26T10:17:43.254273,94,38,Sydney,Firefox,facebook.com
+user_29101,192.168.157.242,Mobile,ad_9772,2025-11-27T00:14:43.254273,114,43,New York,Chrome,google.com
+user_78242,192.168.18.134,Tablet,ad_3131,2025-11-26T13:49:43.254273,23,23,Berlin,Firefox,linkedin.com
+user_7311,192.168.58.3,Mobile,ad_4574,2025-11-27T08:06:43.254273,74,7,Tokyo,Edge,google.com
+user_78100,192.168.130.1,Tablet,ad_7930,2025-11-26T20:44:43.254273,33,41,Singapore,Edge,facebook.com
+user_53291,192.168.144.248,Tablet,ad_2163,2025-11-27T01:48:43.254273,98,3,London,Chrome,google.com
+user_83657,192.168.86.116,Mobile,ad_6301,2025-11-26T12:55:43.254273,44,26,Berlin,Edge,facebook.com
+user_49359,192.168.232.64,Tablet,ad_7305,2025-11-27T03:21:43.254273,87,3,Paris,Safari,twitter.com
+user_4904,192.168.203.106,Tablet,ad_4881,2025-11-27T08:20:43.254273,32,1,London,Chrome,linkedin.com
+user_33709,192.168.235.171,Mobile,ad_9834,2025-11-26T23:39:43.254273,105,15,Tokyo,Firefox,google.com
+user_82445,192.168.72.35,Desktop,ad_3187,2025-11-26T11:00:43.254273,69,41,Singapore,Firefox,linkedin.com
+user_61686,192.168.15.165,Tablet,ad_8298,2025-11-27T00:20:43.254273,28,8,Sydney,Firefox,direct
+user_26038,192.168.176.7,Mobile,ad_2534,2025-11-26T20:49:43.254273,42,20,Tokyo,Safari,twitter.com
+user_35702,192.168.81.35,Tablet,ad_682,2025-11-27T06:16:43.254273,78,5,Mumbai,Safari,direct
+user_5326,192.168.38.195,Mobile,ad_5373,2025-11-27T04:45:43.254273,100,49,Singapore,Firefox,linkedin.com
+user_34708,192.168.105.226,Desktop,ad_6285,2025-11-26T12:02:43.254273,35,16,London,Firefox,linkedin.com
+user_93356,192.168.80.27,Mobile,ad_8221,2025-11-26T22:46:43.254273,105,47,Berlin,Safari,twitter.com
+user_26834,192.168.113.210,Desktop,ad_6140,2025-11-26T15:17:43.254273,81,31,Paris,Edge,google.com
+user_7364,192.168.231.232,Tablet,ad_8275,2025-11-26T22:19:43.254273,105,35,Berlin,Chrome,linkedin.com
+user_93020,192.168.72.156,Desktop,ad_347,2025-11-26T23:07:43.254273,48,23,Sydney,Firefox,twitter.com
+user_25588,192.168.126.131,Desktop,ad_4595,2025-11-26T22:13:43.254273,114,14,Tokyo,Edge,google.com
+user_93941,192.168.138.51,Tablet,ad_1613,2025-11-26T18:28:43.254273,22,50,Paris,Edge,google.com
+user_81626,192.168.161.86,Mobile,ad_7051,2025-11-26T23:10:43.254273,76,36,New York,Edge,twitter.com
+user_88520,192.168.25.175,Tablet,ad_9238,2025-11-26T17:31:43.254273,108,24,Tokyo,Safari,linkedin.com
+user_21726,192.168.196.186,Mobile,ad_4602,2025-11-27T00:54:43.254273,52,45,Berlin,Firefox,direct
+user_4909,192.168.254.117,Mobile,ad_3195,2025-11-26T20:59:43.254273,111,9,Mumbai,Safari,linkedin.com
+user_50189,192.168.141.252,Desktop,ad_4169,2025-11-26T13:29:43.254273,83,30,Tokyo,Edge,facebook.com
+user_52124,192.168.186.140,Tablet,ad_7028,2025-11-26T15:10:43.254273,77,26,Sydney,Firefox,linkedin.com
+user_90796,192.168.214.176,Tablet,ad_3529,2025-11-26T22:06:43.254273,94,6,Paris,Firefox,linkedin.com
+user_95425,192.168.202.25,Mobile,ad_3790,2025-11-26T15:08:43.254273,45,7,Sydney,Safari,facebook.com
+user_94798,192.168.45.243,Tablet,ad_9062,2025-11-27T00:08:43.254273,35,47,New York,Edge,facebook.com
+user_43366,192.168.30.58,Mobile,ad_5880,2025-11-27T03:30:43.254273,22,24,Singapore,Firefox,google.com
+user_67249,192.168.124.209,Tablet,ad_3038,2025-11-26T23:31:43.254273,112,41,New York,Safari,twitter.com
+user_13369,192.168.133.36,Desktop,ad_3735,2025-11-26T19:13:43.254273,103,20,Sydney,Chrome,twitter.com
+user_66703,192.168.181.75,Desktop,ad_9836,2025-11-26T17:09:43.254273,61,6,Singapore,Safari,linkedin.com
+user_57332,192.168.157.218,Mobile,ad_188,2025-11-26T15:24:43.254273,91,31,Sydney,Firefox,twitter.com
+user_84411,192.168.127.66,Tablet,ad_9415,2025-11-27T04:20:43.254273,38,24,Paris,Edge,facebook.com
+user_52224,192.168.40.182,Mobile,ad_7491,2025-11-26T12:56:43.254273,71,5,London,Firefox,twitter.com
+user_24981,192.168.128.154,Desktop,ad_2188,2025-11-27T05:32:43.254273,46,24,Paris,Edge,linkedin.com
+user_72650,192.168.2.250,Tablet,ad_9221,2025-11-27T07:52:43.254273,87,32,Sydney,Safari,google.com
+user_76703,192.168.61.59,Mobile,ad_2841,2025-11-26T21:38:43.254273,54,44,Berlin,Chrome,linkedin.com
+user_6781,192.168.44.103,Mobile,ad_4760,2025-11-27T07:07:43.254273,32,4,Berlin,Safari,google.com
+user_71729,192.168.163.242,Desktop,ad_7336,2025-11-27T01:56:43.254273,22,9,Berlin,Chrome,google.com
+user_6682,192.168.97.246,Tablet,ad_6633,2025-11-26T14:52:43.254273,70,43,Mumbai,Firefox,twitter.com
+user_41508,192.168.6.245,Mobile,ad_3998,2025-11-26T17:16:43.254273,21,24,Sydney,Firefox,twitter.com
+user_22477,192.168.221.169,Tablet,ad_8237,2025-11-26T22:28:43.254273,68,32,Mumbai,Chrome,facebook.com
+user_19283,192.168.18.179,Mobile,ad_8222,2025-11-26T18:19:43.254273,20,44,Sydney,Chrome,direct
+user_98176,192.168.28.34,Tablet,ad_688,2025-11-27T06:17:43.254273,44,45,Paris,Chrome,facebook.com
+user_38675,192.168.118.201,Mobile,ad_8051,2025-11-26T18:56:43.254273,11,27,London,Chrome,facebook.com
+user_67305,192.168.181.58,Mobile,ad_7589,2025-11-26T21:26:43.254273,53,3,Tokyo,Safari,linkedin.com
+user_63224,192.168.12.19,Desktop,ad_909,2025-11-27T02:12:43.254273,37,49,Tokyo,Safari,google.com
+user_95254,192.168.111.195,Tablet,ad_3499,2025-11-27T02:02:43.254273,8,3,London,Edge,direct
+user_92558,192.168.229.157,Mobile,ad_9654,2025-11-27T02:35:43.254273,113,23,Paris,Firefox,direct
+user_55102,192.168.20.217,Tablet,ad_2508,2025-11-26T14:03:43.254273,101,23,Paris,Chrome,direct
+user_39559,192.168.163.231,Tablet,ad_4210,2025-11-27T05:54:43.254273,110,41,Paris,Chrome,facebook.com
+user_46009,192.168.42.219,Mobile,ad_9933,2025-11-26T17:59:43.254273,46,28,Mumbai,Safari,facebook.com
+user_89896,192.168.22.42,Mobile,ad_3055,2025-11-27T04:05:43.254273,38,32,Mumbai,Chrome,linkedin.com
+user_58241,192.168.101.3,Mobile,ad_3714,2025-11-27T00:10:43.254273,58,19,Tokyo,Safari,facebook.com
+user_15370,192.168.133.119,Tablet,ad_3659,2025-11-26T20:18:43.254273,116,4,Singapore,Safari,google.com
+user_61419,192.168.245.233,Mobile,ad_9239,2025-11-27T01:00:43.254273,90,18,Mumbai,Firefox,google.com
+user_46881,192.168.219.204,Tablet,ad_2666,2025-11-27T09:59:43.254273,98,14,Sydney,Safari,direct
+user_71259,192.168.4.5,Mobile,ad_2016,2025-11-27T10:03:43.254273,71,50,Sydney,Firefox,direct
+user_30868,192.168.44.141,Mobile,ad_6910,2025-11-27T00:19:43.254273,104,19,Tokyo,Edge,facebook.com
+user_89837,192.168.201.19,Tablet,ad_5588,2025-11-27T09:00:43.254273,54,4,Mumbai,Firefox,facebook.com
+user_36565,192.168.109.67,Mobile,ad_1236,2025-11-26T16:27:43.254273,93,36,Paris,Chrome,twitter.com
+user_16064,192.168.163.70,Desktop,ad_9983,2025-11-26T19:27:43.254273,115,29,Tokyo,Firefox,facebook.com
+user_85705,192.168.14.72,Tablet,ad_746,2025-11-26T16:40:43.254273,119,18,New York,Safari,google.com
+user_58502,192.168.128.96,Mobile,ad_1271,2025-11-27T09:42:43.254273,118,46,Berlin,Firefox,linkedin.com
+user_12667,192.168.110.67,Desktop,ad_3112,2025-11-27T08:17:43.254273,19,38,New York,Edge,linkedin.com
+user_92157,192.168.74.180,Desktop,ad_935,2025-11-26T19:29:43.254273,65,21,Tokyo,Firefox,linkedin.com
+user_28491,192.168.210.35,Tablet,ad_3299,2025-11-26T13:14:43.254273,32,45,Mumbai,Chrome,twitter.com
+user_62920,192.168.134.68,Mobile,ad_4861,2025-11-26T16:17:43.254273,118,17,New York,Firefox,linkedin.com
+user_95926,192.168.179.26,Tablet,ad_4657,2025-11-26T19:35:43.255610,57,6,London,Firefox,google.com
+user_29839,192.168.198.240,Tablet,ad_926,2025-11-27T09:20:43.255610,84,31,Tokyo,Firefox,direct
+user_79603,192.168.208.223,Mobile,ad_5915,2025-11-26T16:00:43.255610,31,49,Singapore,Firefox,facebook.com
+user_20982,192.168.179.206,Tablet,ad_6269,2025-11-26T11:13:43.255610,97,15,Mumbai,Firefox,direct
+user_80307,192.168.235.119,Desktop,ad_2924,2025-11-26T12:18:43.255610,19,5,New York,Edge,google.com
+user_51298,192.168.53.58,Desktop,ad_5043,2025-11-27T00:57:43.255610,83,48,Sydney,Edge,linkedin.com
+user_66505,192.168.102.158,Desktop,ad_6120,2025-11-26T14:21:43.255610,79,12,Sydney,Firefox,google.com
+user_44878,192.168.232.30,Mobile,ad_3734,2025-11-26T17:29:43.255610,113,16,Tokyo,Edge,linkedin.com
+user_74367,192.168.5.64,Tablet,ad_2062,2025-11-26T12:48:43.255610,40,33,London,Chrome,facebook.com
+user_89147,192.168.139.248,Mobile,ad_9517,2025-11-27T04:24:43.255610,6,35,Berlin,Chrome,twitter.com
+user_48806,192.168.240.200,Mobile,ad_7108,2025-11-27T00:26:43.255610,55,48,Paris,Chrome,direct
+user_53761,192.168.81.127,Desktop,ad_4428,2025-11-26T13:17:43.255610,118,38,Singapore,Firefox,facebook.com
+user_17654,192.168.166.82,Tablet,ad_2895,2025-11-26T13:05:43.255610,83,37,Paris,Edge,twitter.com
+user_56602,192.168.85.194,Desktop,ad_9476,2025-11-27T06:03:43.255610,53,9,London,Safari,facebook.com
+user_13053,192.168.141.48,Tablet,ad_1785,2025-11-27T01:28:43.255610,52,28,Sydney,Firefox,direct
+user_16472,192.168.23.177,Desktop,ad_4476,2025-11-27T03:34:43.255610,90,26,Singapore,Edge,google.com
+user_84522,192.168.183.26,Mobile,ad_5250,2025-11-26T12:53:43.255610,8,19,London,Safari,twitter.com
+user_10799,192.168.108.152,Desktop,ad_4719,2025-11-27T07:46:43.255610,56,39,Singapore,Safari,facebook.com
+user_6343,192.168.67.241,Desktop,ad_1480,2025-11-27T09:33:43.255610,35,33,Berlin,Edge,twitter.com
+user_39132,192.168.98.10,Mobile,ad_9190,2025-11-26T17:21:43.255610,26,18,Tokyo,Safari,direct
+user_14847,192.168.69.55,Tablet,ad_2220,2025-11-27T07:34:43.255610,3,49,Mumbai,Chrome,direct
+user_62626,192.168.113.240,Mobile,ad_3302,2025-11-27T06:56:43.255610,22,2,London,Edge,twitter.com
+user_59752,192.168.164.118,Desktop,ad_7450,2025-11-27T02:40:43.255610,31,11,Mumbai,Firefox,google.com
+user_64043,192.168.77.107,Desktop,ad_5099,2025-11-27T08:06:43.255610,102,33,New York,Chrome,direct
+user_52039,192.168.191.16,Mobile,ad_5412,2025-11-27T07:42:43.255610,97,23,London,Firefox,google.com
+user_79714,192.168.35.205,Tablet,ad_4523,2025-11-26T10:38:43.255610,93,16,New York,Edge,direct
+user_12961,192.168.121.32,Desktop,ad_1054,2025-11-26T14:10:43.255610,110,10,Sydney,Edge,facebook.com
+user_33269,192.168.244.177,Mobile,ad_8184,2025-11-26T10:26:43.255610,120,28,Mumbai,Edge,linkedin.com
+user_93102,192.168.243.235,Tablet,ad_9443,2025-11-26T16:52:43.255610,57,21,Sydney,Chrome,linkedin.com
+user_37522,192.168.123.0,Mobile,ad_3424,2025-11-26T18:41:43.255610,48,16,London,Safari,twitter.com
+user_35204,192.168.151.92,Mobile,ad_1656,2025-11-26T16:56:43.255610,37,1,Paris,Firefox,google.com
+user_51572,192.168.196.16,Mobile,ad_4219,2025-11-27T02:23:43.255610,91,30,Berlin,Edge,google.com
+user_99557,192.168.19.15,Desktop,ad_9639,2025-11-27T07:21:43.255610,115,29,London,Edge,direct
+user_54224,192.168.160.19,Tablet,ad_3701,2025-11-27T10:08:43.255610,92,19,London,Edge,linkedin.com
+user_60314,192.168.130.161,Desktop,ad_1997,2025-11-26T16:35:43.255610,99,39,London,Edge,facebook.com
+user_62735,192.168.150.19,Tablet,ad_7206,2025-11-26T22:50:43.255610,99,48,Singapore,Safari,direct
+user_30685,192.168.97.19,Desktop,ad_7669,2025-11-26T16:04:43.255610,92,15,Paris,Edge,facebook.com
+user_75495,192.168.164.42,Tablet,ad_6697,2025-11-26T23:22:43.255610,57,46,Sydney,Chrome,google.com
+user_88294,192.168.87.152,Tablet,ad_9520,2025-11-26T14:26:43.255610,111,36,Tokyo,Firefox,twitter.com
+user_69794,192.168.252.90,Desktop,ad_6591,2025-11-27T07:10:43.255610,101,32,Berlin,Safari,google.com
+user_96482,192.168.24.41,Mobile,ad_1388,2025-11-27T08:58:43.255610,107,32,Berlin,Chrome,facebook.com
+user_60326,192.168.77.145,Tablet,ad_7775,2025-11-27T01:33:43.255610,83,20,New York,Chrome,facebook.com
+user_62446,192.168.5.55,Desktop,ad_3357,2025-11-26T12:55:43.255610,28,16,Singapore,Chrome,direct
+user_95899,192.168.136.167,Desktop,ad_3937,2025-11-26T12:59:43.255610,103,16,New York,Safari,facebook.com
+user_61452,192.168.99.166,Mobile,ad_1874,2025-11-26T15:48:43.255610,65,24,Mumbai,Edge,linkedin.com
+user_84366,192.168.236.50,Desktop,ad_4507,2025-11-26T20:44:43.255610,45,45,Singapore,Firefox,linkedin.com
+user_6301,192.168.21.54,Desktop,ad_8935,2025-11-27T08:23:43.255610,47,7,Mumbai,Safari,direct
+user_64477,192.168.17.17,Desktop,ad_3358,2025-11-27T05:13:43.255610,40,9,Sydney,Firefox,direct
+user_68700,192.168.72.163,Tablet,ad_2384,2025-11-26T14:49:43.255610,91,5,Singapore,Chrome,linkedin.com
+user_48038,192.168.244.17,Mobile,ad_8398,2025-11-27T08:21:43.255610,45,46,Tokyo,Edge,linkedin.com
+user_24253,192.168.249.237,Mobile,ad_5488,2025-11-26T15:47:43.255610,12,22,Mumbai,Chrome,twitter.com
+user_33262,192.168.44.146,Tablet,ad_8218,2025-11-26T15:09:43.255610,46,14,Singapore,Firefox,google.com
+user_81510,192.168.31.71,Desktop,ad_6876,2025-11-26T13:26:43.255610,113,22,Tokyo,Safari,direct
+user_28892,192.168.7.106,Tablet,ad_4419,2025-11-26T20:09:43.255610,115,45,Singapore,Chrome,direct
+user_6468,192.168.131.182,Mobile,ad_2417,2025-11-27T09:18:43.255610,11,27,New York,Safari,google.com
+user_28393,192.168.240.152,Desktop,ad_3100,2025-11-27T03:55:43.255610,86,3,Sydney,Edge,google.com
+user_92540,192.168.254.193,Mobile,ad_9694,2025-11-27T04:55:43.255610,38,28,Berlin,Chrome,linkedin.com
+user_58495,192.168.148.90,Mobile,ad_5875,2025-11-27T06:09:43.255610,9,23,New York,Firefox,google.com
+user_19336,192.168.17.14,Tablet,ad_2089,2025-11-27T09:13:43.255610,63,3,New York,Firefox,facebook.com
+user_49140,192.168.25.149,Desktop,ad_2512,2025-11-27T06:10:43.255610,43,48,Mumbai,Firefox,facebook.com
+user_29566,192.168.12.226,Mobile,ad_9623,2025-11-26T13:24:43.255610,106,36,Paris,Chrome,google.com
+user_72347,192.168.185.103,Desktop,ad_6870,2025-11-27T00:32:43.255610,79,48,Berlin,Edge,facebook.com
+user_18565,192.168.119.105,Tablet,ad_958,2025-11-26T20:37:43.255610,12,43,London,Edge,direct
+user_83256,192.168.156.169,Desktop,ad_4575,2025-11-26T22:55:43.255610,78,9,Sydney,Firefox,direct
+user_70301,192.168.149.217,Desktop,ad_287,2025-11-27T09:36:43.255610,36,35,New York,Chrome,facebook.com
+user_33082,192.168.160.130,Desktop,ad_1524,2025-11-26T19:55:43.255610,15,12,Singapore,Safari,twitter.com
+user_58418,192.168.137.21,Tablet,ad_6563,2025-11-27T07:57:43.255610,108,10,Mumbai,Edge,linkedin.com
+user_6276,192.168.227.69,Desktop,ad_8534,2025-11-26T16:10:43.255610,74,16,Singapore,Firefox,facebook.com
+user_49345,192.168.143.1,Desktop,ad_829,2025-11-26T16:57:43.255610,100,42,Berlin,Safari,facebook.com
+user_44070,192.168.97.205,Mobile,ad_1971,2025-11-26T17:05:43.256610,34,29,Mumbai,Firefox,linkedin.com
+user_35872,192.168.159.34,Desktop,ad_6397,2025-11-26T22:57:43.256610,90,3,Berlin,Safari,linkedin.com
+user_46655,192.168.207.59,Tablet,ad_3941,2025-11-27T01:51:43.256610,24,35,Paris,Safari,linkedin.com
+user_28905,192.168.83.77,Desktop,ad_4423,2025-11-26T15:13:43.256610,51,9,New York,Chrome,direct
+user_14850,192.168.90.96,Desktop,ad_5970,2025-11-26T11:56:43.256610,37,31,Paris,Safari,twitter.com
+user_25236,192.168.29.196,Mobile,ad_2401,2025-11-27T06:07:43.256610,17,47,Paris,Safari,twitter.com
+user_10543,192.168.139.170,Mobile,ad_6577,2025-11-27T08:33:43.256610,22,45,London,Edge,linkedin.com
+user_93707,192.168.43.228,Mobile,ad_4192,2025-11-26T16:17:43.256610,111,17,Tokyo,Safari,facebook.com
+user_73437,192.168.175.125,Mobile,ad_4900,2025-11-26T19:26:43.256610,62,45,Tokyo,Safari,direct
+user_89543,192.168.206.20,Desktop,ad_7122,2025-11-27T02:46:43.256610,43,50,Tokyo,Firefox,linkedin.com
+user_24144,192.168.96.131,Desktop,ad_377,2025-11-26T13:44:43.256610,24,2,Sydney,Safari,twitter.com
+user_76262,192.168.225.218,Desktop,ad_9176,2025-11-26T14:41:43.256610,28,28,London,Safari,direct
+user_46861,192.168.247.2,Desktop,ad_9273,2025-11-26T14:44:43.256610,59,17,Mumbai,Edge,direct
+user_29806,192.168.44.174,Tablet,ad_3878,2025-11-27T00:42:43.256610,78,20,New York,Firefox,facebook.com
+user_45405,192.168.48.155,Tablet,ad_7424,2025-11-26T23:59:43.256610,111,36,Paris,Chrome,facebook.com
+user_82128,192.168.248.8,Desktop,ad_3359,2025-11-26T14:23:43.256610,101,24,London,Safari,direct
+user_65355,192.168.93.232,Mobile,ad_5973,2025-11-26T19:31:43.256610,16,50,New York,Firefox,google.com
+user_27527,192.168.4.209,Tablet,ad_4110,2025-11-26T18:05:43.256610,32,22,Tokyo,Chrome,linkedin.com
+user_26595,192.168.32.103,Mobile,ad_5002,2025-11-26T15:46:43.256610,61,18,Singapore,Edge,facebook.com
+user_45367,192.168.241.127,Desktop,ad_5604,2025-11-27T04:07:43.256610,67,39,Tokyo,Edge,google.com
+user_91109,192.168.80.75,Tablet,ad_9463,2025-11-26T14:19:43.256610,89,44,Berlin,Chrome,facebook.com
+user_41409,192.168.73.10,Tablet,ad_9499,2025-11-26T11:43:43.256610,42,44,New York,Chrome,google.com
+user_27801,192.168.247.227,Tablet,ad_8093,2025-11-26T12:40:43.256610,66,42,London,Edge,twitter.com
+user_69571,192.168.153.185,Mobile,ad_6813,2025-11-26T14:06:43.256610,111,43,Sydney,Edge,linkedin.com
+user_99238,192.168.74.75,Mobile,ad_7962,2025-11-26T21:15:43.256610,84,48,Mumbai,Safari,google.com
+user_51818,192.168.146.140,Desktop,ad_576,2025-11-27T03:36:43.256610,11,15,Berlin,Firefox,google.com
+user_76045,192.168.215.251,Mobile,ad_4583,2025-11-27T04:24:43.256610,11,5,Mumbai,Firefox,twitter.com
+user_40627,192.168.64.172,Mobile,ad_5691,2025-11-27T03:41:43.256610,95,9,Mumbai,Safari,direct
+user_34795,192.168.77.14,Desktop,ad_2118,2025-11-27T09:42:43.256610,31,43,London,Safari,facebook.com
+user_86502,192.168.20.127,Desktop,ad_9685,2025-11-26T15:20:43.256610,24,36,Tokyo,Safari,google.com
+user_17361,192.168.237.168,Desktop,ad_6024,2025-11-26T22:11:43.256610,41,9,London,Chrome,linkedin.com
+user_34216,192.168.59.52,Tablet,ad_4854,2025-11-26T12:18:43.256610,10,28,Singapore,Firefox,linkedin.com
+user_48724,192.168.65.208,Mobile,ad_8705,2025-11-26T19:33:43.256610,106,6,Paris,Chrome,google.com
+user_68154,192.168.127.6,Desktop,ad_2456,2025-11-27T01:13:43.256610,3,34,New York,Chrome,linkedin.com
+user_6948,192.168.158.13,Desktop,ad_8810,2025-11-26T19:01:43.256610,110,18,Berlin,Edge,direct
+user_13612,192.168.161.220,Mobile,ad_954,2025-11-26T18:56:43.256610,11,27,London,Safari,facebook.com
+user_38978,192.168.7.231,Tablet,ad_676,2025-11-27T06:44:43.256610,84,10,Mumbai,Safari,twitter.com
+user_38063,192.168.82.159,Tablet,ad_2197,2025-11-26T22:04:43.256610,74,23,Mumbai,Firefox,direct
+user_60817,192.168.79.85,Desktop,ad_6923,2025-11-26T17:56:43.256610,61,43,Tokyo,Edge,linkedin.com
+user_24895,192.168.115.210,Mobile,ad_5652,2025-11-26T22:59:43.256610,62,31,Tokyo,Safari,twitter.com
+user_1219,192.168.182.48,Mobile,ad_9964,2025-11-27T09:40:43.256610,84,15,Paris,Firefox,linkedin.com
+user_5311,192.168.148.113,Desktop,ad_566,2025-11-26T13:46:43.256610,110,23,Tokyo,Firefox,twitter.com
+user_36331,192.168.7.234,Desktop,ad_3099,2025-11-27T06:17:43.256610,89,8,London,Firefox,linkedin.com
+user_73767,192.168.165.95,Tablet,ad_7933,2025-11-26T20:59:43.256610,10,44,Paris,Firefox,facebook.com
+user_47981,192.168.251.3,Desktop,ad_5558,2025-11-26T15:32:43.256610,11,23,Mumbai,Chrome,direct
+user_36712,192.168.95.245,Mobile,ad_2112,2025-11-27T01:02:43.256610,84,13,Paris,Firefox,twitter.com
+user_66866,192.168.125.210,Desktop,ad_2204,2025-11-26T22:13:43.256610,50,8,Sydney,Edge,facebook.com
+user_95706,192.168.0.36,Mobile,ad_9437,2025-11-27T08:53:43.256610,71,16,London,Edge,facebook.com
+user_27926,192.168.130.19,Tablet,ad_8831,2025-11-26T15:29:43.256610,35,14,Singapore,Safari,google.com
+user_56288,192.168.7.195,Desktop,ad_6734,2025-11-26T10:25:43.256610,45,2,Sydney,Edge,direct
+user_93678,192.168.35.61,Tablet,ad_6764,2025-11-27T04:31:43.256610,76,50,Paris,Firefox,twitter.com
+user_54618,192.168.178.222,Tablet,ad_429,2025-11-27T04:06:43.256610,7,34,Paris,Firefox,linkedin.com
+user_61993,192.168.86.247,Tablet,ad_1785,2025-11-27T09:16:43.256610,6,3,Tokyo,Edge,google.com
+user_23518,192.168.51.251,Mobile,ad_7441,2025-11-26T17:32:43.256610,107,1,New York,Firefox,twitter.com
+user_52526,192.168.156.5,Desktop,ad_6945,2025-11-26T17:17:43.256610,92,3,Paris,Firefox,google.com
+user_66265,192.168.126.227,Tablet,ad_9187,2025-11-26T16:00:43.256610,76,23,Sydney,Safari,twitter.com
+user_33372,192.168.123.14,Mobile,ad_435,2025-11-27T03:57:43.256610,3,45,Sydney,Firefox,direct
+user_69793,192.168.177.8,Tablet,ad_2982,2025-11-26T16:59:43.256610,64,39,Tokyo,Firefox,google.com
+user_15540,192.168.50.122,Tablet,ad_5665,2025-11-26T21:44:43.256610,108,2,Tokyo,Chrome,google.com
+user_48671,192.168.164.173,Tablet,ad_8118,2025-11-26T23:41:43.256610,75,45,Tokyo,Edge,direct
+user_23984,192.168.47.106,Tablet,ad_4199,2025-11-27T00:08:43.256610,75,2,Berlin,Chrome,facebook.com
+user_47904,192.168.102.181,Mobile,ad_9718,2025-11-27T02:58:43.256610,12,16,Singapore,Firefox,direct
+user_27230,192.168.19.248,Desktop,ad_8676,2025-11-27T04:23:43.256610,31,19,Tokyo,Edge,facebook.com
+user_96655,192.168.138.27,Mobile,ad_6003,2025-11-26T16:06:43.256610,66,4,Tokyo,Edge,facebook.com
+user_12356,192.168.106.168,Desktop,ad_2416,2025-11-27T09:18:43.256610,58,4,Tokyo,Edge,direct
+user_46292,192.168.250.235,Tablet,ad_209,2025-11-26T18:03:43.256610,111,4,London,Firefox,google.com
+user_30222,192.168.133.214,Mobile,ad_5842,2025-11-27T07:30:43.256610,14,47,Mumbai,Edge,direct
+user_22608,192.168.40.94,Tablet,ad_4418,2025-11-27T03:49:43.256610,42,17,Tokyo,Firefox,linkedin.com
+user_72976,192.168.64.176,Desktop,ad_7935,2025-11-26T19:38:43.256610,32,9,Tokyo,Chrome,direct
+user_51432,192.168.182.147,Desktop,ad_6119,2025-11-27T09:32:43.256610,52,11,Sydney,Edge,google.com
+user_77662,192.168.188.116,Mobile,ad_164,2025-11-26T12:31:43.257610,45,28,Singapore,Firefox,twitter.com
+user_88407,192.168.190.97,Mobile,ad_6879,2025-11-26T16:15:43.257610,83,23,New York,Edge,twitter.com
+user_94592,192.168.156.144,Mobile,ad_3166,2025-11-27T06:04:43.257610,92,26,Paris,Safari,linkedin.com
+user_61783,192.168.140.185,Mobile,ad_8879,2025-11-26T16:04:43.257610,21,10,Sydney,Safari,direct
+user_92599,192.168.193.254,Mobile,ad_4427,2025-11-26T11:49:43.257610,73,36,Sydney,Safari,google.com
+user_86180,192.168.103.151,Desktop,ad_2958,2025-11-26T21:48:43.257610,63,28,Tokyo,Firefox,google.com
+user_97660,192.168.248.249,Mobile,ad_9488,2025-11-27T01:36:43.257610,31,18,Berlin,Firefox,linkedin.com
+user_64423,192.168.82.149,Desktop,ad_5166,2025-11-26T19:51:43.257610,111,49,Paris,Firefox,google.com
+user_2234,192.168.217.62,Mobile,ad_6072,2025-11-26T10:56:43.257610,115,20,Paris,Firefox,twitter.com
+user_90939,192.168.114.114,Desktop,ad_2676,2025-11-26T12:19:43.257610,61,48,New York,Firefox,linkedin.com
+user_39639,192.168.65.226,Mobile,ad_4450,2025-11-27T04:22:43.257610,33,14,London,Chrome,facebook.com
+user_9552,192.168.51.36,Tablet,ad_8368,2025-11-26T21:00:43.257610,81,6,Paris,Chrome,google.com
+user_82218,192.168.15.143,Mobile,ad_978,2025-11-26T22:46:43.257610,90,23,Paris,Firefox,facebook.com
+user_39391,192.168.80.19,Mobile,ad_792,2025-11-26T10:22:43.257610,83,41,London,Chrome,facebook.com
+user_60499,192.168.78.178,Desktop,ad_1685,2025-11-27T05:30:43.257610,70,8,Tokyo,Firefox,twitter.com
+user_13322,192.168.180.134,Mobile,ad_9762,2025-11-26T11:17:43.257610,93,47,Tokyo,Safari,direct
+user_93723,192.168.56.199,Mobile,ad_2384,2025-11-26T19:12:43.257610,79,25,Tokyo,Firefox,facebook.com
+user_23484,192.168.184.151,Tablet,ad_7002,2025-11-27T05:32:43.257610,63,8,Tokyo,Chrome,facebook.com
+user_83899,192.168.104.168,Desktop,ad_3679,2025-11-26T19:08:43.257610,63,28,Paris,Firefox,direct
+user_85084,192.168.26.146,Desktop,ad_760,2025-11-26T10:39:43.257610,80,50,Singapore,Firefox,facebook.com
+user_40750,192.168.138.180,Desktop,ad_7652,2025-11-26T18:14:43.257610,23,14,Berlin,Edge,linkedin.com
+user_88347,192.168.105.38,Desktop,ad_7869,2025-11-27T04:28:43.257610,30,24,Sydney,Edge,linkedin.com
+user_78512,192.168.63.84,Mobile,ad_1290,2025-11-26T12:56:43.257610,89,49,Singapore,Edge,twitter.com
+user_17790,192.168.163.6,Desktop,ad_2561,2025-11-26T14:39:43.257610,87,8,New York,Firefox,google.com
+user_42339,192.168.80.19,Desktop,ad_4023,2025-11-26T20:37:43.257610,98,38,Sydney,Firefox,google.com
+user_35472,192.168.86.156,Desktop,ad_5204,2025-11-26T12:52:43.257610,5,3,Paris,Chrome,direct
+user_28987,192.168.126.22,Mobile,ad_5636,2025-11-26T20:39:43.257610,24,12,Berlin,Chrome,facebook.com
+user_23182,192.168.153.22,Mobile,ad_9880,2025-11-26T12:57:43.257610,77,37,Singapore,Safari,google.com
+user_72163,192.168.45.229,Tablet,ad_6022,2025-11-27T05:47:43.257610,24,45,Tokyo,Safari,direct
+user_69672,192.168.40.79,Tablet,ad_896,2025-11-27T09:33:43.257610,19,34,New York,Chrome,twitter.com
+user_92027,192.168.182.190,Desktop,ad_2351,2025-11-27T08:39:43.257610,25,32,New York,Firefox,linkedin.com
+user_70511,192.168.13.220,Tablet,ad_2388,2025-11-26T13:05:43.257610,30,31,Sydney,Safari,facebook.com
+user_42804,192.168.167.56,Mobile,ad_1987,2025-11-27T00:05:43.257610,66,33,New York,Firefox,direct
+user_6090,192.168.59.125,Tablet,ad_1625,2025-11-26T13:11:43.257610,6,35,Paris,Edge,google.com
+user_27504,192.168.100.85,Mobile,ad_3910,2025-11-26T21:01:43.257610,59,23,Sydney,Safari,direct
+user_73957,192.168.66.1,Tablet,ad_9297,2025-11-26T22:29:43.257610,102,3,New York,Edge,linkedin.com
+user_25361,192.168.253.202,Mobile,ad_1560,2025-11-27T03:58:43.257610,90,40,Tokyo,Firefox,direct
+user_39525,192.168.253.189,Tablet,ad_4432,2025-11-26T23:19:43.257610,36,10,Berlin,Edge,facebook.com
+user_83682,192.168.253.115,Mobile,ad_7879,2025-11-26T20:49:43.257610,18,25,Sydney,Chrome,direct
+user_70442,192.168.62.66,Mobile,ad_3473,2025-11-26T21:18:43.257610,106,37,New York,Chrome,direct
+user_72133,192.168.198.138,Mobile,ad_7451,2025-11-26T15:23:43.257610,24,23,Tokyo,Edge,twitter.com
+user_67320,192.168.38.92,Tablet,ad_1687,2025-11-26T15:58:43.257610,47,43,Tokyo,Firefox,linkedin.com
+user_51684,192.168.180.1,Desktop,ad_4553,2025-11-26T22:40:43.257610,41,41,New York,Firefox,direct
+user_41218,192.168.219.3,Tablet,ad_6891,2025-11-26T15:05:43.257610,60,19,Tokyo,Firefox,linkedin.com
+user_51950,192.168.240.128,Mobile,ad_7267,2025-11-26T10:39:43.257610,40,16,Sydney,Firefox,direct
+user_17991,192.168.81.196,Desktop,ad_9042,2025-11-26T18:35:43.257610,31,10,Mumbai,Firefox,facebook.com
+user_15465,192.168.104.196,Tablet,ad_6248,2025-11-26T16:18:43.257610,2,26,Berlin,Edge,twitter.com
+user_26336,192.168.68.44,Desktop,ad_1358,2025-11-26T20:40:43.257610,49,26,Singapore,Chrome,linkedin.com
+user_38959,192.168.119.83,Tablet,ad_3440,2025-11-27T08:03:43.257610,74,13,London,Firefox,linkedin.com
+user_87326,192.168.160.44,Desktop,ad_4978,2025-11-27T01:16:43.257610,80,35,Singapore,Safari,facebook.com
+user_78542,192.168.228.108,Desktop,ad_2706,2025-11-26T18:13:43.257610,28,4,Sydney,Firefox,google.com
+user_59312,192.168.85.133,Mobile,ad_3844,2025-11-26T23:49:43.257610,33,50,Berlin,Chrome,google.com
+user_9655,192.168.59.181,Desktop,ad_8293,2025-11-27T10:01:43.257610,72,35,Singapore,Edge,linkedin.com
+user_20982,192.168.86.246,Mobile,ad_1384,2025-11-26T10:52:43.257610,92,28,New York,Firefox,twitter.com
+user_79412,192.168.199.122,Desktop,ad_6099,2025-11-26T10:39:43.257610,30,43,London,Safari,linkedin.com
+user_40606,192.168.122.93,Mobile,ad_3174,2025-11-26T18:50:43.257610,90,7,Tokyo,Firefox,google.com
+user_57291,192.168.230.248,Tablet,ad_2842,2025-11-26T16:40:43.257610,39,25,Mumbai,Edge,twitter.com
+user_95435,192.168.174.19,Mobile,ad_9199,2025-11-27T00:48:43.257610,23,1,Tokyo,Edge,twitter.com
+user_26213,192.168.249.173,Desktop,ad_7793,2025-11-26T22:33:43.257610,53,32,Berlin,Edge,direct
+user_85051,192.168.225.109,Desktop,ad_9708,2025-11-27T02:38:43.257610,6,17,Mumbai,Edge,linkedin.com
+user_7959,192.168.234.142,Mobile,ad_8646,2025-11-27T06:56:43.257610,75,28,Paris,Chrome,google.com
+user_34897,192.168.192.229,Desktop,ad_5032,2025-11-26T11:54:43.257610,81,21,Mumbai,Safari,linkedin.com
+user_12028,192.168.231.177,Tablet,ad_9274,2025-11-26T20:39:43.257610,75,32,Berlin,Safari,twitter.com
+user_20421,192.168.137.166,Desktop,ad_5756,2025-11-26T10:36:43.257610,49,25,Paris,Edge,linkedin.com
+user_3457,192.168.178.208,Tablet,ad_4574,2025-11-26T13:04:43.257610,98,46,Sydney,Safari,direct
+user_22200,192.168.83.51,Tablet,ad_2860,2025-11-26T20:37:43.257610,63,10,New York,Firefox,direct
+user_48580,192.168.178.224,Desktop,ad_8300,2025-11-26T18:52:43.257610,96,30,Sydney,Firefox,google.com
+user_3605,192.168.178.246,Tablet,ad_7357,2025-11-26T22:39:43.257610,14,46,New York,Firefox,direct
+user_42240,192.168.106.127,Mobile,ad_8324,2025-11-27T00:51:43.258609,15,8,New York,Safari,facebook.com
+user_57797,192.168.111.158,Mobile,ad_158,2025-11-27T02:37:43.258609,105,21,Mumbai,Firefox,twitter.com
+user_85297,192.168.62.28,Tablet,ad_1361,2025-11-26T11:32:43.258609,18,41,Tokyo,Firefox,google.com
+user_17152,192.168.251.65,Tablet,ad_8880,2025-11-26T17:48:43.258609,94,40,Tokyo,Chrome,direct
+user_96667,192.168.187.30,Tablet,ad_424,2025-11-27T09:27:43.258609,89,34,Singapore,Chrome,facebook.com
+user_34722,192.168.21.18,Desktop,ad_7193,2025-11-26T16:14:43.258609,62,31,Singapore,Firefox,linkedin.com
+user_68046,192.168.167.5,Tablet,ad_6968,2025-11-26T19:13:43.258609,20,2,Berlin,Chrome,linkedin.com
+user_3773,192.168.196.108,Mobile,ad_6110,2025-11-26T12:58:43.258609,94,31,Singapore,Chrome,google.com
+user_22237,192.168.254.45,Mobile,ad_9054,2025-11-26T15:01:43.258609,84,28,Berlin,Firefox,facebook.com
+user_98145,192.168.0.86,Mobile,ad_8844,2025-11-26T11:05:43.258609,117,32,Berlin,Safari,twitter.com
+user_56142,192.168.171.45,Mobile,ad_4661,2025-11-26T10:27:43.258609,63,5,New York,Chrome,google.com
+user_15103,192.168.222.92,Mobile,ad_8246,2025-11-27T07:11:43.258609,26,49,Sydney,Edge,google.com
+user_73809,192.168.77.179,Mobile,ad_7654,2025-11-27T06:00:43.258609,45,31,Paris,Chrome,direct
+user_32447,192.168.20.123,Tablet,ad_313,2025-11-26T19:02:43.258609,23,16,Paris,Edge,facebook.com
+user_47852,192.168.249.45,Tablet,ad_9744,2025-11-27T03:20:43.258609,63,39,Singapore,Firefox,direct
+user_29799,192.168.71.189,Tablet,ad_6316,2025-11-27T03:28:43.258609,109,39,London,Chrome,linkedin.com
+user_56099,192.168.202.117,Tablet,ad_6443,2025-11-27T00:27:43.258609,52,39,New York,Safari,google.com
+user_5090,192.168.251.216,Tablet,ad_6906,2025-11-26T22:33:43.258609,62,9,Paris,Edge,linkedin.com
+user_95815,192.168.206.221,Mobile,ad_3126,2025-11-26T21:20:43.258609,42,8,Tokyo,Chrome,twitter.com
+user_2918,192.168.80.255,Mobile,ad_7768,2025-11-26T13:20:43.258609,61,37,Mumbai,Firefox,direct
+user_47909,192.168.28.1,Mobile,ad_2729,2025-11-26T13:15:43.258609,83,31,Berlin,Edge,facebook.com
+user_84715,192.168.113.187,Mobile,ad_5466,2025-11-27T09:22:43.258609,65,14,Singapore,Safari,twitter.com
+user_71330,192.168.101.243,Mobile,ad_9962,2025-11-27T07:19:43.258609,31,42,Sydney,Edge,direct
+user_46441,192.168.70.40,Desktop,ad_6571,2025-11-27T07:06:43.258609,76,35,Singapore,Firefox,linkedin.com
+user_53584,192.168.74.162,Tablet,ad_4896,2025-11-27T03:57:43.258609,48,37,Singapore,Firefox,google.com
+user_84045,192.168.118.115,Desktop,ad_5053,2025-11-27T03:58:43.258609,105,29,Paris,Edge,direct
+user_95894,192.168.148.157,Desktop,ad_1345,2025-11-26T23:24:43.258609,17,41,Singapore,Chrome,facebook.com
+user_95854,192.168.120.80,Mobile,ad_5576,2025-11-26T14:44:43.258609,71,8,Sydney,Firefox,direct
+user_15876,192.168.237.161,Mobile,ad_679,2025-11-26T11:10:43.258609,44,42,Singapore,Firefox,linkedin.com
+user_63547,192.168.18.241,Mobile,ad_5016,2025-11-26T12:06:43.258609,55,17,Singapore,Chrome,twitter.com
+user_53148,192.168.144.175,Tablet,ad_7947,2025-11-27T09:30:43.258609,5,10,Berlin,Edge,direct
+user_70406,192.168.159.7,Tablet,ad_6403,2025-11-26T12:54:43.258609,53,18,New York,Chrome,linkedin.com
+user_6816,192.168.3.7,Tablet,ad_6734,2025-11-27T05:52:43.258609,18,19,Singapore,Safari,facebook.com
+user_40411,192.168.119.236,Mobile,ad_3663,2025-11-27T07:25:43.258609,15,6,Mumbai,Safari,direct
+user_89408,192.168.4.71,Mobile,ad_1218,2025-11-27T01:45:43.258609,77,16,Tokyo,Edge,twitter.com
+user_48984,192.168.38.88,Tablet,ad_9913,2025-11-27T00:43:43.258609,109,26,London,Firefox,google.com
+user_52225,192.168.31.190,Tablet,ad_2332,2025-11-26T15:08:43.258609,7,36,New York,Safari,linkedin.com
+user_12445,192.168.180.8,Desktop,ad_9423,2025-11-26T22:52:43.258609,113,21,Sydney,Chrome,linkedin.com
+user_69855,192.168.36.76,Desktop,ad_6366,2025-11-26T19:50:43.258609,41,23,Paris,Chrome,linkedin.com
+user_90938,192.168.210.49,Mobile,ad_5825,2025-11-27T07:36:43.258609,24,24,Sydney,Chrome,direct
+user_22148,192.168.6.81,Mobile,ad_2184,2025-11-27T08:46:43.258609,8,47,Tokyo,Chrome,facebook.com
+user_55786,192.168.29.202,Tablet,ad_1774,2025-11-26T23:22:43.258609,91,2,London,Chrome,direct
+user_60534,192.168.186.79,Desktop,ad_262,2025-11-26T12:02:43.258609,75,2,Berlin,Chrome,google.com
+user_90013,192.168.238.45,Mobile,ad_9384,2025-11-26T14:53:43.258609,27,4,Mumbai,Edge,twitter.com
+user_64776,192.168.114.105,Desktop,ad_9399,2025-11-27T09:07:43.258609,2,24,Tokyo,Safari,google.com
+user_56454,192.168.150.138,Desktop,ad_5895,2025-11-26T13:48:43.258609,26,34,Berlin,Edge,twitter.com
+user_65011,192.168.89.147,Mobile,ad_1536,2025-11-26T18:19:43.258609,117,43,Berlin,Chrome,google.com
+user_59954,192.168.46.140,Mobile,ad_6394,2025-11-26T12:12:43.258609,68,50,London,Chrome,twitter.com
+user_79372,192.168.58.42,Mobile,ad_2007,2025-11-26T19:29:43.258609,93,7,Singapore,Edge,direct
+user_9550,192.168.62.145,Tablet,ad_7983,2025-11-26T16:54:43.258609,113,30,Mumbai,Firefox,direct
+user_6985,192.168.52.188,Desktop,ad_7109,2025-11-27T06:49:43.258609,97,28,Singapore,Safari,direct
+user_13005,192.168.1.196,Desktop,ad_6201,2025-11-26T14:48:43.258609,73,24,Tokyo,Firefox,direct
+user_32383,192.168.177.6,Mobile,ad_2546,2025-11-26T16:47:43.258609,60,19,Paris,Chrome,linkedin.com
+user_46264,192.168.41.178,Tablet,ad_3079,2025-11-26T20:00:43.258609,75,42,London,Firefox,direct
+user_33549,192.168.191.145,Mobile,ad_8421,2025-11-26T12:39:43.258609,84,23,Singapore,Safari,direct
+user_44473,192.168.63.12,Mobile,ad_3333,2025-11-26T20:50:43.258609,94,6,Sydney,Safari,twitter.com
+user_45861,192.168.200.102,Tablet,ad_5788,2025-11-26T19:56:43.258609,70,24,Singapore,Safari,facebook.com
+user_53708,192.168.102.145,Mobile,ad_5476,2025-11-27T05:04:43.258609,95,36,Mumbai,Edge,direct
+user_27331,192.168.19.225,Desktop,ad_1697,2025-11-27T09:03:43.258609,60,16,Tokyo,Edge,direct
+user_20329,192.168.10.233,Tablet,ad_6240,2025-11-26T19:14:43.258609,49,15,Mumbai,Chrome,twitter.com
+user_40263,192.168.141.192,Mobile,ad_8801,2025-11-26T23:09:43.258609,21,11,Berlin,Edge,google.com
+user_20548,192.168.198.160,Mobile,ad_3401,2025-11-27T09:50:43.258609,85,36,Singapore,Edge,linkedin.com
+user_57937,192.168.165.218,Mobile,ad_1806,2025-11-27T05:04:43.258609,19,26,London,Chrome,linkedin.com
+user_51605,192.168.149.142,Tablet,ad_7175,2025-11-27T06:18:43.258609,21,18,New York,Chrome,google.com
+user_74467,192.168.248.192,Mobile,ad_8248,2025-11-26T12:07:43.258609,81,7,Paris,Firefox,direct
+user_66909,192.168.96.92,Mobile,ad_3537,2025-11-27T00:02:43.258609,43,50,London,Safari,twitter.com
+user_90831,192.168.103.172,Tablet,ad_4707,2025-11-27T08:46:43.258609,75,40,London,Safari,google.com
+user_7719,192.168.199.206,Desktop,ad_2934,2025-11-26T21:39:43.258609,56,42,London,Chrome,twitter.com
+user_33483,192.168.170.244,Tablet,ad_6743,2025-11-27T08:59:43.258609,69,34,Mumbai,Safari,twitter.com
+user_12907,192.168.123.20,Desktop,ad_1958,2025-11-27T00:17:43.259609,106,38,New York,Edge,direct
+user_47433,192.168.100.115,Mobile,ad_5090,2025-11-26T18:20:43.259609,77,47,New York,Chrome,twitter.com
+user_43315,192.168.154.184,Tablet,ad_1427,2025-11-27T09:42:43.259609,52,23,Berlin,Edge,twitter.com
+user_68709,192.168.10.88,Desktop,ad_6057,2025-11-26T12:35:43.259609,80,6,Tokyo,Firefox,twitter.com
+user_57621,192.168.101.133,Mobile,ad_1860,2025-11-26T20:16:43.259609,78,13,Mumbai,Edge,twitter.com
+user_83033,192.168.83.122,Tablet,ad_5638,2025-11-26T18:12:43.259609,47,10,Tokyo,Safari,twitter.com
+user_8633,192.168.41.97,Mobile,ad_9185,2025-11-26T11:46:43.259609,45,10,London,Edge,google.com
+user_83484,192.168.145.180,Tablet,ad_8762,2025-11-26T10:32:43.259609,77,38,London,Edge,twitter.com
+user_72270,192.168.223.228,Tablet,ad_9323,2025-11-26T22:57:43.259609,50,15,Mumbai,Firefox,twitter.com
+user_70144,192.168.79.185,Tablet,ad_5643,2025-11-26T21:23:43.259609,105,39,London,Edge,twitter.com
+user_27974,192.168.164.152,Desktop,ad_3946,2025-11-26T20:25:43.259609,77,25,New York,Safari,direct
+user_79552,192.168.181.228,Desktop,ad_9012,2025-11-27T05:56:43.259609,10,18,Paris,Safari,twitter.com
+user_11149,192.168.79.176,Tablet,ad_3743,2025-11-27T01:45:43.259609,15,29,Sydney,Edge,linkedin.com
+user_90204,192.168.239.152,Tablet,ad_4914,2025-11-26T21:25:43.259609,4,6,Sydney,Edge,twitter.com
+user_19293,192.168.112.136,Mobile,ad_7350,2025-11-26T18:17:43.259609,25,13,New York,Chrome,twitter.com
+user_7584,192.168.216.76,Tablet,ad_5295,2025-11-26T14:49:43.259609,63,11,Paris,Chrome,linkedin.com
+user_19716,192.168.201.205,Mobile,ad_8054,2025-11-26T18:15:43.259609,21,29,Sydney,Edge,google.com
+user_94158,192.168.218.151,Mobile,ad_3768,2025-11-26T11:27:43.259609,5,10,Tokyo,Edge,direct
+user_97628,192.168.164.227,Desktop,ad_5832,2025-11-26T19:21:43.259609,82,21,Singapore,Safari,linkedin.com
+user_80487,192.168.144.140,Desktop,ad_9582,2025-11-27T08:35:43.259609,115,14,Tokyo,Firefox,facebook.com
+user_4933,192.168.96.254,Desktop,ad_5406,2025-11-26T15:24:43.259609,120,48,Paris,Chrome,direct
+user_45043,192.168.146.199,Desktop,ad_9200,2025-11-26T21:35:43.259609,2,15,Tokyo,Safari,google.com
+user_70673,192.168.24.201,Mobile,ad_8071,2025-11-26T14:19:43.259609,102,21,Mumbai,Safari,direct
+user_17166,192.168.148.174,Mobile,ad_6964,2025-11-26T16:47:43.259609,3,9,Sydney,Firefox,direct
+user_42501,192.168.36.177,Tablet,ad_5359,2025-11-27T01:45:43.259609,110,24,Singapore,Chrome,google.com
+user_45305,192.168.5.67,Desktop,ad_4481,2025-11-27T07:26:43.259609,96,36,London,Chrome,direct
+user_30679,192.168.182.249,Mobile,ad_6944,2025-11-27T07:16:43.259609,53,43,Tokyo,Firefox,facebook.com
+user_19903,192.168.26.227,Tablet,ad_2388,2025-11-27T05:21:43.259609,69,11,Singapore,Safari,facebook.com
+user_81714,192.168.175.236,Mobile,ad_5552,2025-11-26T13:58:43.259609,102,39,London,Firefox,facebook.com
+user_76661,192.168.54.37,Desktop,ad_1225,2025-11-26T19:53:43.259609,92,40,Paris,Firefox,direct
+user_14634,192.168.216.69,Mobile,ad_6407,2025-11-26T14:14:43.259609,79,13,Mumbai,Safari,linkedin.com
+user_50912,192.168.5.101,Desktop,ad_1623,2025-11-27T07:33:43.259609,61,31,Tokyo,Chrome,google.com
+user_9739,192.168.10.249,Mobile,ad_3878,2025-11-27T06:54:43.259609,102,5,London,Firefox,linkedin.com
+user_24918,192.168.164.3,Desktop,ad_2241,2025-11-26T11:17:43.259609,24,4,London,Chrome,facebook.com
+user_47477,192.168.239.238,Desktop,ad_7614,2025-11-26T23:52:43.259609,58,16,New York,Chrome,linkedin.com
+user_9606,192.168.140.248,Mobile,ad_7298,2025-11-26T13:07:43.259609,47,15,Paris,Chrome,direct
+user_66858,192.168.153.209,Mobile,ad_5029,2025-11-27T08:08:43.259609,72,22,Mumbai,Edge,google.com
+user_93750,192.168.195.104,Desktop,ad_3813,2025-11-26T11:44:43.259609,106,6,Paris,Firefox,twitter.com
+user_47675,192.168.145.100,Desktop,ad_2632,2025-11-26T23:26:43.259609,28,22,Berlin,Firefox,linkedin.com
+user_55274,192.168.206.158,Tablet,ad_6562,2025-11-27T04:40:43.259609,6,20,Singapore,Edge,twitter.com
+user_93587,192.168.170.138,Desktop,ad_6838,2025-11-26T20:38:43.259609,92,30,Paris,Chrome,google.com
+user_31692,192.168.70.10,Tablet,ad_856,2025-11-27T07:23:43.259609,105,20,Tokyo,Firefox,twitter.com
+user_31355,192.168.5.65,Mobile,ad_3418,2025-11-26T15:08:43.259609,60,41,London,Safari,linkedin.com
+user_89963,192.168.133.87,Mobile,ad_9875,2025-11-27T02:58:43.259609,112,46,Tokyo,Chrome,linkedin.com
+user_69751,192.168.26.77,Tablet,ad_2389,2025-11-26T12:50:43.259609,34,37,Paris,Edge,linkedin.com
+user_68712,192.168.193.227,Tablet,ad_4959,2025-11-27T01:39:43.259609,24,48,Tokyo,Safari,twitter.com
+user_62625,192.168.229.83,Desktop,ad_4797,2025-11-27T02:57:43.259609,4,41,Paris,Safari,linkedin.com
+user_54143,192.168.18.149,Mobile,ad_1566,2025-11-26T19:01:43.259609,118,32,Paris,Safari,twitter.com
+user_26019,192.168.101.43,Desktop,ad_5973,2025-11-27T02:27:43.259609,51,42,Tokyo,Firefox,google.com
+user_92177,192.168.139.181,Mobile,ad_7433,2025-11-26T15:53:43.259609,23,5,Singapore,Chrome,direct
+user_91387,192.168.185.41,Tablet,ad_8980,2025-11-27T04:20:43.259609,40,24,Tokyo,Chrome,twitter.com
+user_29782,192.168.206.210,Tablet,ad_9438,2025-11-27T00:02:43.259609,9,43,New York,Safari,linkedin.com
+user_59449,192.168.183.107,Mobile,ad_2626,2025-11-27T04:52:43.259609,15,14,Sydney,Chrome,facebook.com
+user_63384,192.168.220.242,Desktop,ad_6630,2025-11-26T17:25:43.259609,88,7,Paris,Safari,twitter.com
+user_29396,192.168.114.130,Mobile,ad_7313,2025-11-27T00:49:43.259609,56,4,Singapore,Edge,linkedin.com
+user_66710,192.168.215.223,Mobile,ad_7977,2025-11-26T23:53:43.259609,3,31,New York,Edge,twitter.com
+user_21641,192.168.47.135,Desktop,ad_5112,2025-11-27T04:12:43.259609,116,48,Paris,Safari,facebook.com
+user_77168,192.168.83.205,Desktop,ad_8682,2025-11-26T20:04:43.259609,45,17,Mumbai,Edge,direct
+user_45314,192.168.189.59,Mobile,ad_2901,2025-11-27T03:46:43.259609,119,18,Mumbai,Firefox,twitter.com
+user_75584,192.168.31.250,Tablet,ad_9245,2025-11-27T10:06:43.259609,57,19,Mumbai,Safari,direct
+user_4445,192.168.217.142,Tablet,ad_9254,2025-11-26T23:38:43.259609,5,47,New York,Edge,linkedin.com
+user_38906,192.168.109.233,Desktop,ad_6688,2025-11-26T12:59:43.259609,104,45,Paris,Chrome,linkedin.com
+user_41494,192.168.64.132,Tablet,ad_6545,2025-11-26T21:07:43.259609,7,25,Mumbai,Firefox,linkedin.com
+user_26719,192.168.250.167,Mobile,ad_991,2025-11-27T02:45:43.259609,42,9,London,Chrome,twitter.com
+user_42934,192.168.233.8,Mobile,ad_4373,2025-11-27T06:40:43.259609,56,37,Tokyo,Edge,google.com
+user_39169,192.168.33.175,Mobile,ad_738,2025-11-26T16:08:43.260616,103,45,Tokyo,Safari,direct
+user_76279,192.168.43.208,Mobile,ad_1758,2025-11-27T06:32:43.260616,119,29,Sydney,Chrome,google.com
+user_82496,192.168.226.152,Desktop,ad_7455,2025-11-27T04:41:43.260616,61,11,Tokyo,Safari,google.com
+user_35220,192.168.178.74,Tablet,ad_3592,2025-11-26T19:09:43.260616,118,23,Paris,Firefox,google.com
+user_8403,192.168.125.117,Desktop,ad_3157,2025-11-27T02:41:43.260616,106,34,New York,Firefox,direct
+user_7344,192.168.220.67,Tablet,ad_4279,2025-11-26T11:57:43.260616,87,24,Mumbai,Firefox,linkedin.com
+user_48522,192.168.12.206,Mobile,ad_1732,2025-11-26T22:52:43.260616,65,33,London,Edge,direct
+user_83018,192.168.14.3,Tablet,ad_5419,2025-11-26T20:14:43.260616,71,47,New York,Firefox,direct
+user_11226,192.168.155.106,Mobile,ad_3408,2025-11-27T07:52:43.260616,86,8,Tokyo,Safari,direct
+user_14926,192.168.1.208,Tablet,ad_8857,2025-11-26T15:27:43.260616,96,27,Sydney,Safari,facebook.com
+user_19411,192.168.47.202,Desktop,ad_8045,2025-11-27T01:16:43.260616,74,16,Paris,Edge,google.com
+user_81434,192.168.243.19,Mobile,ad_8330,2025-11-26T16:51:43.260616,74,39,New York,Safari,twitter.com
+user_1049,192.168.110.26,Desktop,ad_5974,2025-11-27T02:05:43.260616,38,36,New York,Edge,google.com
+user_63197,192.168.251.37,Mobile,ad_5639,2025-11-26T10:37:43.260616,94,30,Mumbai,Chrome,linkedin.com
+user_35448,192.168.180.219,Mobile,ad_6658,2025-11-26T17:51:43.260616,35,13,Sydney,Edge,facebook.com
+user_88243,192.168.230.169,Mobile,ad_5186,2025-11-26T12:10:43.260616,36,21,Singapore,Safari,linkedin.com
+user_69134,192.168.52.238,Mobile,ad_5070,2025-11-26T17:29:43.260616,9,38,London,Edge,direct
+user_34034,192.168.51.28,Desktop,ad_916,2025-11-26T19:49:43.260616,93,22,Tokyo,Firefox,google.com
+user_51353,192.168.25.160,Tablet,ad_7815,2025-11-27T09:45:43.260616,61,11,Sydney,Edge,linkedin.com
+user_57383,192.168.49.158,Mobile,ad_4481,2025-11-27T03:55:43.260616,30,27,London,Safari,google.com
+user_12713,192.168.64.174,Tablet,ad_9955,2025-11-27T04:14:43.260616,100,43,Paris,Safari,linkedin.com
+user_6641,192.168.52.146,Tablet,ad_7244,2025-11-27T07:17:43.260616,72,28,Mumbai,Edge,direct
+user_56657,192.168.107.50,Mobile,ad_3431,2025-11-27T09:05:43.260616,12,21,London,Chrome,direct
+user_29459,192.168.37.94,Tablet,ad_4186,2025-11-27T05:37:43.260616,38,45,Mumbai,Safari,direct
+user_25639,192.168.156.39,Desktop,ad_3347,2025-11-26T16:25:43.260616,96,11,Sydney,Safari,direct
+user_15912,192.168.245.241,Desktop,ad_3977,2025-11-26T13:47:43.260616,10,40,Tokyo,Edge,twitter.com
+user_14430,192.168.178.3,Tablet,ad_9427,2025-11-26T20:03:43.260616,76,23,Singapore,Safari,twitter.com
+user_29840,192.168.87.153,Tablet,ad_9743,2025-11-27T08:05:43.260616,55,6,London,Edge,linkedin.com
+user_11958,192.168.226.54,Tablet,ad_8936,2025-11-27T00:16:43.260616,38,23,Tokyo,Edge,facebook.com
+user_18504,192.168.174.76,Mobile,ad_3132,2025-11-27T06:19:43.260616,62,34,Mumbai,Chrome,facebook.com
+user_27424,192.168.22.228,Tablet,ad_4339,2025-11-26T21:46:43.260616,119,14,London,Edge,linkedin.com
+user_83863,192.168.117.1,Desktop,ad_9096,2025-11-26T16:53:43.260616,35,15,London,Safari,direct
+user_95022,192.168.238.78,Mobile,ad_7970,2025-11-26T15:17:43.260616,6,13,Berlin,Edge,twitter.com
+user_52187,192.168.73.215,Mobile,ad_6324,2025-11-26T18:15:43.260616,18,38,Mumbai,Edge,direct
+user_76775,192.168.171.59,Desktop,ad_7187,2025-11-27T06:32:43.260616,36,32,Sydney,Chrome,direct
+user_95844,192.168.117.230,Mobile,ad_5613,2025-11-26T23:42:43.260616,69,10,Mumbai,Safari,twitter.com
+user_56819,192.168.249.61,Mobile,ad_4341,2025-11-27T01:00:43.260616,56,26,Singapore,Firefox,facebook.com
+user_45355,192.168.170.33,Mobile,ad_7621,2025-11-26T15:01:43.260616,5,6,Tokyo,Safari,facebook.com
+user_20229,192.168.63.44,Tablet,ad_3300,2025-11-26T20:27:43.260616,90,33,Tokyo,Edge,facebook.com
+user_22499,192.168.226.124,Desktop,ad_9763,2025-11-26T20:09:43.260616,32,24,Berlin,Firefox,facebook.com
+user_34529,192.168.70.186,Tablet,ad_3793,2025-11-26T22:43:43.260616,26,5,Tokyo,Safari,facebook.com
+user_76671,192.168.78.31,Mobile,ad_9480,2025-11-26T21:05:43.260616,78,12,London,Edge,direct
+user_10600,192.168.185.154,Mobile,ad_9048,2025-11-26T13:34:43.260616,54,7,Mumbai,Chrome,direct
+user_24764,192.168.5.146,Mobile,ad_9707,2025-11-26T19:17:43.260616,100,39,Mumbai,Safari,direct
+user_80062,192.168.233.52,Mobile,ad_6589,2025-11-27T01:27:43.260616,81,26,Sydney,Chrome,direct
+user_14713,192.168.29.84,Tablet,ad_9898,2025-11-27T07:33:43.260616,93,8,Singapore,Edge,facebook.com
+user_47761,192.168.233.133,Desktop,ad_7926,2025-11-27T07:56:43.260616,65,20,Singapore,Safari,direct
+user_43284,192.168.43.235,Desktop,ad_1229,2025-11-26T23:54:43.260616,91,47,Mumbai,Edge,linkedin.com
+user_78202,192.168.233.12,Tablet,ad_3898,2025-11-26T18:38:43.260616,22,10,Mumbai,Firefox,facebook.com
+user_92427,192.168.119.203,Desktop,ad_1387,2025-11-27T07:11:43.260616,17,24,Paris,Firefox,google.com
+user_30375,192.168.109.223,Desktop,ad_5533,2025-11-26T22:47:43.260616,54,33,Berlin,Chrome,twitter.com
+user_38299,192.168.166.163,Mobile,ad_5257,2025-11-26T18:53:43.260616,108,16,Paris,Edge,linkedin.com
+user_84729,192.168.212.53,Mobile,ad_5914,2025-11-27T03:06:43.260616,98,24,Paris,Firefox,google.com
+user_66097,192.168.204.104,Tablet,ad_4401,2025-11-26T10:45:43.260616,31,40,Paris,Edge,linkedin.com
+user_66353,192.168.178.60,Desktop,ad_4433,2025-11-27T03:15:43.260616,37,19,Singapore,Edge,linkedin.com
+user_35183,192.168.83.2,Mobile,ad_8094,2025-11-27T03:44:43.260616,52,40,Mumbai,Edge,twitter.com
+user_61044,192.168.119.253,Desktop,ad_7412,2025-11-27T08:51:43.260616,25,28,New York,Safari,google.com
+user_65868,192.168.134.137,Tablet,ad_4731,2025-11-26T19:40:43.260616,73,1,Paris,Edge,twitter.com
+user_95417,192.168.215.106,Desktop,ad_929,2025-11-26T18:46:43.260616,95,7,Sydney,Firefox,direct
+user_17694,192.168.35.180,Desktop,ad_2502,2025-11-27T02:13:43.260616,25,10,Tokyo,Safari,linkedin.com
+user_65246,192.168.227.190,Desktop,ad_5989,2025-11-26T17:39:43.260616,102,33,London,Safari,linkedin.com
+user_28616,192.168.186.16,Mobile,ad_645,2025-11-26T17:06:43.260616,68,13,London,Firefox,twitter.com
+user_88450,192.168.191.80,Tablet,ad_809,2025-11-26T16:07:43.260616,33,18,Paris,Chrome,linkedin.com
+user_52511,192.168.15.122,Mobile,ad_2270,2025-11-27T01:04:43.260616,12,15,Berlin,Safari,linkedin.com
+user_66472,192.168.64.23,Tablet,ad_8199,2025-11-26T17:27:43.260616,26,24,New York,Chrome,linkedin.com
+user_98974,192.168.244.5,Mobile,ad_7430,2025-11-26T19:35:43.260616,67,45,London,Edge,twitter.com
+user_51079,192.168.25.239,Desktop,ad_3269,2025-11-27T00:02:43.260616,4,47,New York,Edge,direct
+user_21969,192.168.68.167,Tablet,ad_8994,2025-11-26T16:45:43.260616,44,6,Paris,Edge,direct
+user_8339,192.168.5.77,Desktop,ad_118,2025-11-27T09:04:43.261614,38,27,Paris,Firefox,direct
+user_41614,192.168.188.27,Tablet,ad_3322,2025-11-27T01:49:43.261614,106,8,Berlin,Safari,direct
+user_65556,192.168.192.139,Tablet,ad_3709,2025-11-26T13:01:43.261614,37,34,Paris,Edge,google.com
+user_96338,192.168.189.219,Desktop,ad_6746,2025-11-26T11:26:43.261614,108,46,Tokyo,Edge,google.com
+user_34079,192.168.70.220,Tablet,ad_8456,2025-11-26T12:14:43.261614,13,16,New York,Edge,google.com
+user_6992,192.168.246.40,Mobile,ad_1154,2025-11-26T22:24:43.261614,5,21,New York,Chrome,google.com
+user_64572,192.168.213.96,Mobile,ad_9143,2025-11-26T18:47:43.261614,80,46,New York,Firefox,twitter.com
+user_54647,192.168.110.234,Desktop,ad_2583,2025-11-26T16:23:43.261614,9,31,Paris,Safari,google.com
+user_72886,192.168.98.101,Mobile,ad_2100,2025-11-26T12:02:43.261614,71,5,Paris,Safari,direct
+user_87166,192.168.39.161,Desktop,ad_1668,2025-11-26T17:41:43.261614,42,23,Mumbai,Edge,direct
+user_58172,192.168.158.193,Mobile,ad_5856,2025-11-27T05:48:43.261614,75,27,Mumbai,Firefox,twitter.com
+user_41017,192.168.188.147,Mobile,ad_2327,2025-11-26T18:38:43.261614,75,4,Sydney,Firefox,google.com
+user_21660,192.168.38.59,Tablet,ad_5907,2025-11-26T17:23:43.261614,40,37,Singapore,Edge,linkedin.com
+user_69792,192.168.157.116,Tablet,ad_3013,2025-11-26T17:00:43.261614,29,8,London,Safari,linkedin.com
+user_44796,192.168.134.123,Desktop,ad_8182,2025-11-26T17:10:43.261614,57,14,Paris,Chrome,google.com
+user_89679,192.168.229.186,Tablet,ad_8442,2025-11-26T18:58:43.261614,3,29,New York,Firefox,direct
+user_37618,192.168.90.4,Desktop,ad_4222,2025-11-26T13:29:43.261614,14,19,Mumbai,Safari,facebook.com
+user_13526,192.168.56.90,Tablet,ad_1206,2025-11-27T03:04:43.261614,80,19,Singapore,Firefox,linkedin.com
+user_36335,192.168.21.78,Tablet,ad_1579,2025-11-26T23:09:43.261614,11,48,Mumbai,Edge,linkedin.com
+user_99582,192.168.224.193,Mobile,ad_2564,2025-11-27T07:04:43.261614,93,42,Paris,Edge,direct
+user_20866,192.168.194.30,Desktop,ad_5051,2025-11-27T01:33:43.261614,95,17,Berlin,Firefox,linkedin.com
+user_4975,192.168.167.13,Desktop,ad_8618,2025-11-27T05:46:43.261614,105,25,Sydney,Edge,google.com
+user_30904,192.168.221.216,Desktop,ad_9912,2025-11-26T14:03:43.261614,13,12,London,Firefox,direct
+user_52881,192.168.182.203,Desktop,ad_7477,2025-11-26T20:01:43.261614,10,47,London,Chrome,twitter.com
+user_29682,192.168.173.4,Desktop,ad_3463,2025-11-26T20:24:43.261614,91,23,Tokyo,Edge,facebook.com
+user_57488,192.168.75.143,Mobile,ad_6499,2025-11-26T10:42:43.261614,116,20,Paris,Edge,facebook.com
+user_48507,192.168.152.6,Tablet,ad_6348,2025-11-26T22:55:43.261614,91,40,Tokyo,Edge,google.com
+user_40960,192.168.141.127,Mobile,ad_7636,2025-11-26T15:20:43.261614,84,35,Tokyo,Safari,direct
+user_58757,192.168.243.62,Mobile,ad_5898,2025-11-27T05:34:43.261614,45,27,Paris,Chrome,facebook.com
+user_89173,192.168.130.34,Mobile,ad_418,2025-11-26T11:59:43.261614,31,9,London,Firefox,facebook.com
+user_90693,192.168.21.249,Tablet,ad_4030,2025-11-27T01:49:43.261614,51,42,Tokyo,Edge,google.com
+user_81259,192.168.162.31,Mobile,ad_4228,2025-11-26T18:54:43.261614,35,13,London,Edge,linkedin.com
+user_73081,192.168.178.89,Tablet,ad_8984,2025-11-27T05:25:43.261614,102,4,New York,Chrome,facebook.com
+user_31768,192.168.21.188,Tablet,ad_874,2025-11-27T01:23:43.261614,35,34,Tokyo,Chrome,facebook.com
+user_35622,192.168.119.177,Desktop,ad_6392,2025-11-27T08:54:43.261614,49,43,Paris,Firefox,facebook.com
+user_71198,192.168.205.212,Tablet,ad_2859,2025-11-27T07:01:43.261614,23,2,Singapore,Chrome,twitter.com
+user_43417,192.168.173.6,Tablet,ad_9920,2025-11-26T21:12:43.261614,27,24,Paris,Edge,google.com
+user_57859,192.168.255.205,Mobile,ad_7869,2025-11-26T13:42:43.261614,37,34,Paris,Safari,linkedin.com
+user_12997,192.168.101.149,Tablet,ad_6337,2025-11-26T18:48:43.261614,102,31,Singapore,Safari,twitter.com
+user_69394,192.168.165.226,Tablet,ad_4072,2025-11-27T01:18:43.261614,50,22,Berlin,Chrome,twitter.com
+user_32374,192.168.50.102,Mobile,ad_3493,2025-11-27T10:16:43.261614,43,42,Berlin,Firefox,direct
+user_19083,192.168.77.178,Desktop,ad_6005,2025-11-26T15:24:43.261614,11,47,Berlin,Chrome,google.com
+user_98517,192.168.118.12,Desktop,ad_8982,2025-11-26T15:39:43.261614,95,28,New York,Chrome,twitter.com
+user_40206,192.168.113.112,Tablet,ad_1916,2025-11-27T09:26:43.261614,75,38,Mumbai,Edge,twitter.com
+user_18710,192.168.198.9,Tablet,ad_6370,2025-11-26T11:51:43.261614,11,27,Berlin,Firefox,direct
+user_98041,192.168.185.202,Mobile,ad_3865,2025-11-26T11:20:43.261614,34,9,Paris,Safari,twitter.com
+user_87769,192.168.228.140,Desktop,ad_3053,2025-11-26T12:34:43.261614,101,42,Tokyo,Edge,direct
+user_45755,192.168.147.69,Mobile,ad_5894,2025-11-26T19:59:43.261614,117,17,Tokyo,Chrome,google.com
+user_24146,192.168.181.251,Tablet,ad_8281,2025-11-26T22:01:43.261614,98,24,Paris,Safari,linkedin.com
+user_38300,192.168.176.157,Desktop,ad_6237,2025-11-26T15:08:43.261614,91,40,Singapore,Edge,facebook.com
+user_2687,192.168.112.97,Tablet,ad_9594,2025-11-27T08:18:43.261614,23,22,Paris,Edge,linkedin.com
+user_23417,192.168.161.98,Tablet,ad_9885,2025-11-26T19:33:43.261614,79,6,Singapore,Firefox,facebook.com
+user_67010,192.168.228.24,Desktop,ad_1264,2025-11-26T19:34:43.261614,91,50,New York,Firefox,twitter.com
+user_71402,192.168.221.156,Tablet,ad_6316,2025-11-26T18:10:43.261614,15,21,Sydney,Safari,linkedin.com
+user_69388,192.168.90.243,Tablet,ad_2444,2025-11-26T13:14:43.261614,4,21,Tokyo,Chrome,twitter.com
+user_63057,192.168.40.68,Mobile,ad_4466,2025-11-27T04:10:43.261614,41,29,Berlin,Safari,direct
+user_75793,192.168.200.191,Mobile,ad_6977,2025-11-27T03:49:43.261614,26,1,Sydney,Chrome,direct
+user_24182,192.168.251.108,Desktop,ad_4596,2025-11-26T23:46:43.261614,59,17,New York,Edge,facebook.com
+user_54213,192.168.242.50,Tablet,ad_9616,2025-11-26T10:22:43.261614,22,14,London,Chrome,google.com
+user_72787,192.168.115.1,Desktop,ad_9666,2025-11-27T01:52:43.261614,36,33,Sydney,Firefox,direct
+user_69432,192.168.155.140,Mobile,ad_9581,2025-11-26T14:13:43.261614,26,28,London,Edge,linkedin.com
+user_14089,192.168.243.12,Desktop,ad_3531,2025-11-26T22:00:43.261614,33,14,Singapore,Safari,google.com
+user_39213,192.168.155.116,Desktop,ad_1570,2025-11-27T02:31:43.261614,68,41,London,Firefox,linkedin.com
+user_57110,192.168.14.186,Mobile,ad_9024,2025-11-26T23:14:43.262610,41,1,Mumbai,Safari,direct
+user_58020,192.168.224.253,Desktop,ad_2938,2025-11-26T20:08:43.262610,67,32,London,Firefox,direct
+user_31389,192.168.3.104,Mobile,ad_2916,2025-11-26T14:51:43.262610,32,6,New York,Safari,linkedin.com
+user_75758,192.168.220.92,Desktop,ad_7912,2025-11-26T13:55:43.262610,30,40,Paris,Safari,direct
+user_26873,192.168.17.99,Mobile,ad_9144,2025-11-27T07:49:43.262610,93,48,Berlin,Edge,linkedin.com
+user_63749,192.168.97.103,Mobile,ad_5921,2025-11-27T09:32:43.262610,44,38,Mumbai,Safari,twitter.com
+user_56965,192.168.146.118,Desktop,ad_1709,2025-11-27T06:15:43.262610,16,20,New York,Firefox,twitter.com
+user_21717,192.168.122.115,Desktop,ad_1863,2025-11-27T00:45:43.262610,67,22,Mumbai,Firefox,direct
+user_69135,192.168.49.110,Tablet,ad_506,2025-11-27T02:15:43.262610,97,36,New York,Safari,linkedin.com
+user_40479,192.168.99.99,Tablet,ad_4770,2025-11-26T12:04:43.262610,22,13,Paris,Edge,linkedin.com
+user_49630,192.168.168.122,Mobile,ad_7302,2025-11-26T15:41:43.262610,7,16,London,Edge,google.com
+user_70931,192.168.5.245,Mobile,ad_1332,2025-11-26T15:03:43.262610,113,16,Berlin,Edge,facebook.com
+user_13107,192.168.246.38,Mobile,ad_4883,2025-11-27T08:56:43.262610,117,39,London,Edge,direct
+user_29084,192.168.136.10,Tablet,ad_1724,2025-11-26T16:49:43.262610,107,30,Berlin,Chrome,google.com
+user_69399,192.168.81.89,Desktop,ad_9068,2025-11-27T02:39:43.262610,114,23,Mumbai,Edge,direct
+user_91023,192.168.253.152,Mobile,ad_6501,2025-11-27T03:59:43.262610,90,2,Berlin,Chrome,twitter.com
+user_24455,192.168.61.194,Mobile,ad_8503,2025-11-27T06:44:43.262610,108,17,New York,Edge,facebook.com
+user_17203,192.168.177.255,Mobile,ad_772,2025-11-27T04:48:43.262610,40,50,Singapore,Firefox,linkedin.com
+user_4065,192.168.226.246,Mobile,ad_1987,2025-11-27T08:11:43.262610,103,32,Tokyo,Edge,linkedin.com
+user_91283,192.168.12.213,Desktop,ad_8895,2025-11-26T19:53:43.262610,12,26,Tokyo,Chrome,twitter.com
+user_19688,192.168.41.175,Tablet,ad_1898,2025-11-27T09:55:43.262610,68,45,Berlin,Safari,facebook.com
+user_18862,192.168.196.193,Mobile,ad_9059,2025-11-27T00:05:43.262610,109,47,Berlin,Firefox,facebook.com
+user_82639,192.168.148.63,Mobile,ad_3033,2025-11-26T20:30:43.262610,13,1,Berlin,Chrome,twitter.com
+user_76722,192.168.113.187,Tablet,ad_9446,2025-11-27T08:38:43.262610,59,28,Paris,Chrome,facebook.com
+user_34071,192.168.7.251,Tablet,ad_2795,2025-11-27T02:35:43.262610,78,5,Mumbai,Chrome,twitter.com
+user_13587,192.168.246.181,Mobile,ad_3843,2025-11-27T03:37:43.262610,71,20,Tokyo,Edge,direct
+user_5668,192.168.207.232,Mobile,ad_7949,2025-11-27T02:26:43.262610,40,16,Berlin,Edge,linkedin.com
+user_80989,192.168.174.13,Desktop,ad_1307,2025-11-27T08:59:43.262610,60,15,London,Edge,google.com
+user_46562,192.168.20.159,Tablet,ad_8889,2025-11-26T21:13:43.262610,44,14,New York,Safari,linkedin.com
+user_48242,192.168.139.197,Tablet,ad_5893,2025-11-26T20:19:43.262610,93,49,London,Firefox,linkedin.com
+user_62449,192.168.140.34,Mobile,ad_1533,2025-11-27T00:32:43.262610,69,14,Berlin,Chrome,linkedin.com
+user_10622,192.168.125.19,Tablet,ad_8207,2025-11-27T00:27:43.262610,13,34,Mumbai,Edge,facebook.com
+user_33917,192.168.202.125,Tablet,ad_1990,2025-11-27T02:06:43.262610,86,14,London,Chrome,twitter.com
+user_28311,192.168.160.93,Tablet,ad_8439,2025-11-26T12:51:43.262610,69,5,Berlin,Edge,linkedin.com
+user_76005,192.168.152.188,Desktop,ad_3542,2025-11-26T23:31:43.262610,89,41,Sydney,Firefox,facebook.com
+user_10665,192.168.129.54,Mobile,ad_805,2025-11-26T17:36:43.262610,36,37,Mumbai,Firefox,direct
+user_49553,192.168.48.54,Tablet,ad_2994,2025-11-27T08:50:43.262610,81,35,Singapore,Edge,facebook.com
+user_43294,192.168.251.103,Mobile,ad_4824,2025-11-26T16:25:43.262610,74,7,Tokyo,Firefox,google.com
+user_81580,192.168.45.151,Desktop,ad_3470,2025-11-27T10:17:43.262610,65,37,New York,Safari,google.com
+user_51160,192.168.225.193,Tablet,ad_816,2025-11-27T02:04:43.262610,45,8,London,Safari,twitter.com
+user_24294,192.168.109.17,Mobile,ad_7653,2025-11-26T19:45:43.262610,90,29,Tokyo,Chrome,google.com
+user_40233,192.168.131.27,Tablet,ad_4939,2025-11-26T23:34:43.262610,27,40,Singapore,Firefox,linkedin.com
+user_91392,192.168.216.2,Mobile,ad_9298,2025-11-26T20:09:43.262610,95,40,London,Chrome,google.com
+user_67518,192.168.225.13,Tablet,ad_7471,2025-11-27T03:25:43.262610,114,5,London,Safari,direct
+user_5950,192.168.247.78,Desktop,ad_1220,2025-11-26T15:14:43.262610,99,7,Tokyo,Chrome,direct
+user_55454,192.168.3.24,Tablet,ad_1221,2025-11-27T00:07:43.262610,50,43,Sydney,Firefox,direct
+user_96545,192.168.27.124,Desktop,ad_8098,2025-11-27T04:33:43.262610,93,26,Tokyo,Safari,linkedin.com
+user_99812,192.168.22.255,Mobile,ad_2155,2025-11-26T14:43:43.262610,80,41,London,Chrome,facebook.com
+user_99631,192.168.36.200,Mobile,ad_2610,2025-11-27T03:47:43.262610,19,21,New York,Chrome,google.com
+user_31674,192.168.244.196,Tablet,ad_3881,2025-11-26T22:46:43.262610,47,27,Berlin,Firefox,direct
+user_48342,192.168.245.189,Desktop,ad_8792,2025-11-27T00:03:43.262610,57,48,Mumbai,Firefox,direct
+user_56407,192.168.53.230,Tablet,ad_2393,2025-11-26T16:31:43.262610,37,35,Tokyo,Firefox,google.com
+user_45606,192.168.237.22,Desktop,ad_7427,2025-11-26T17:04:43.262610,28,45,Sydney,Edge,google.com
+user_1644,192.168.235.7,Mobile,ad_9564,2025-11-26T10:21:43.262610,65,48,Tokyo,Firefox,direct
+user_75184,192.168.140.254,Desktop,ad_6271,2025-11-27T02:33:43.262610,89,28,Paris,Firefox,twitter.com
+user_54060,192.168.74.245,Desktop,ad_1661,2025-11-26T13:39:43.262610,54,19,Berlin,Safari,direct
+user_29804,192.168.85.236,Mobile,ad_5952,2025-11-27T02:25:43.262610,86,39,London,Edge,twitter.com
+user_86600,192.168.116.253,Tablet,ad_4750,2025-11-27T09:42:43.262610,103,23,Singapore,Chrome,facebook.com
+user_69560,192.168.158.218,Tablet,ad_2309,2025-11-27T08:40:43.262610,5,50,London,Chrome,linkedin.com
+user_92204,192.168.4.126,Desktop,ad_7454,2025-11-27T03:41:43.262610,50,36,Paris,Chrome,google.com
+user_3664,192.168.104.61,Tablet,ad_5532,2025-11-27T04:56:43.262610,58,26,Mumbai,Edge,twitter.com
+user_90495,192.168.193.180,Desktop,ad_9721,2025-11-27T10:13:43.262610,116,46,Tokyo,Firefox,facebook.com
+user_57345,192.168.39.58,Tablet,ad_7682,2025-11-26T18:27:43.262610,65,17,Sydney,Safari,twitter.com
+user_21999,192.168.234.183,Tablet,ad_882,2025-11-27T06:35:43.262610,109,12,Sydney,Safari,twitter.com
+user_78902,192.168.150.249,Desktop,ad_4035,2025-11-27T01:51:43.262610,3,50,London,Chrome,google.com
+user_35801,192.168.192.138,Mobile,ad_4978,2025-11-27T00:11:43.262610,90,29,London,Safari,facebook.com
+user_54109,192.168.74.245,Desktop,ad_5963,2025-11-26T14:14:43.262610,87,48,Mumbai,Safari,direct
+user_50260,192.168.12.185,Mobile,ad_4007,2025-11-27T09:39:43.263609,48,19,New York,Chrome,facebook.com
+user_35715,192.168.89.150,Mobile,ad_7494,2025-11-26T13:21:43.263609,9,49,Paris,Safari,google.com
+user_24108,192.168.55.10,Mobile,ad_6723,2025-11-26T17:00:43.263609,101,8,New York,Safari,google.com
+user_54342,192.168.26.207,Desktop,ad_307,2025-11-26T15:26:43.263609,67,44,Singapore,Firefox,facebook.com
+user_82893,192.168.240.149,Desktop,ad_8978,2025-11-26T10:33:43.263609,55,32,New York,Safari,facebook.com
+user_1150,192.168.119.103,Desktop,ad_5939,2025-11-27T08:45:43.263609,70,6,Mumbai,Safari,linkedin.com
+user_40350,192.168.22.135,Tablet,ad_7801,2025-11-27T03:06:43.263609,21,39,London,Firefox,direct
+user_69090,192.168.88.25,Tablet,ad_354,2025-11-27T04:21:43.263609,85,22,Mumbai,Safari,facebook.com
+user_53991,192.168.104.85,Tablet,ad_8469,2025-11-27T10:14:43.263609,22,43,New York,Chrome,direct
+user_43056,192.168.252.10,Desktop,ad_8241,2025-11-27T09:07:43.263609,12,1,Mumbai,Edge,twitter.com
+user_95978,192.168.25.243,Desktop,ad_8432,2025-11-27T09:37:43.263609,55,45,Singapore,Firefox,direct
+user_66277,192.168.206.74,Desktop,ad_9585,2025-11-27T02:26:43.263609,11,33,Singapore,Safari,direct
+user_45115,192.168.175.219,Tablet,ad_6269,2025-11-27T01:09:43.263609,85,37,Paris,Firefox,direct
+user_9771,192.168.18.225,Desktop,ad_9332,2025-11-26T19:00:43.263609,41,48,London,Safari,twitter.com
+user_48568,192.168.109.107,Mobile,ad_9430,2025-11-27T03:40:43.263609,42,3,Berlin,Firefox,facebook.com
+user_19615,192.168.43.130,Desktop,ad_1290,2025-11-27T07:08:43.263609,30,21,Paris,Chrome,google.com
+user_14499,192.168.49.89,Tablet,ad_1165,2025-11-27T00:49:43.263609,49,49,Mumbai,Chrome,facebook.com
+user_61596,192.168.152.102,Mobile,ad_1150,2025-11-26T15:06:43.263609,3,22,Berlin,Chrome,facebook.com
+user_63423,192.168.55.193,Mobile,ad_5369,2025-11-26T17:53:43.263609,90,41,Sydney,Chrome,facebook.com
+user_84680,192.168.237.57,Mobile,ad_1065,2025-11-27T09:23:43.263609,66,18,Tokyo,Firefox,facebook.com
+user_50668,192.168.40.39,Tablet,ad_2178,2025-11-26T23:08:43.263609,101,49,Sydney,Edge,facebook.com
+user_61315,192.168.193.152,Tablet,ad_3601,2025-11-27T06:03:43.263609,7,24,Berlin,Edge,facebook.com
+user_59060,192.168.187.243,Desktop,ad_5286,2025-11-27T01:39:43.263609,10,23,Paris,Firefox,direct
+user_59881,192.168.114.220,Tablet,ad_5779,2025-11-27T03:14:43.263609,64,28,Tokyo,Chrome,twitter.com
+user_25168,192.168.86.70,Mobile,ad_9822,2025-11-26T22:04:43.263609,65,23,New York,Safari,facebook.com
+user_51664,192.168.92.79,Tablet,ad_7993,2025-11-26T22:07:43.263609,70,48,Berlin,Chrome,linkedin.com
+user_8821,192.168.177.76,Desktop,ad_4723,2025-11-26T11:57:43.263609,74,29,Sydney,Safari,facebook.com
+user_41121,192.168.150.41,Desktop,ad_1723,2025-11-26T16:46:43.263609,69,19,Tokyo,Safari,linkedin.com
+user_58563,192.168.39.143,Tablet,ad_7721,2025-11-27T05:25:43.263609,5,1,Singapore,Edge,twitter.com
+user_64284,192.168.105.247,Mobile,ad_8667,2025-11-27T06:19:43.263609,46,20,Singapore,Firefox,google.com
+user_33313,192.168.216.61,Tablet,ad_982,2025-11-26T11:28:43.263609,32,42,London,Firefox,twitter.com
+user_92003,192.168.202.146,Desktop,ad_449,2025-11-26T16:42:43.263609,78,14,Berlin,Chrome,google.com
+user_9583,192.168.197.70,Desktop,ad_4458,2025-11-27T02:42:43.263609,90,1,Mumbai,Edge,twitter.com
+user_8150,192.168.65.128,Mobile,ad_5833,2025-11-26T21:36:43.263609,99,23,Singapore,Firefox,linkedin.com
+user_26153,192.168.69.215,Mobile,ad_5533,2025-11-26T19:50:43.263609,107,11,Paris,Edge,linkedin.com
+user_68973,192.168.106.138,Mobile,ad_5647,2025-11-26T16:14:43.263609,17,2,Paris,Firefox,google.com
+user_87202,192.168.128.39,Desktop,ad_7543,2025-11-26T22:59:43.263609,58,41,Singapore,Chrome,google.com
+user_45040,192.168.56.212,Desktop,ad_3340,2025-11-26T12:00:43.263609,53,18,Mumbai,Safari,twitter.com
+user_60852,192.168.178.159,Mobile,ad_3032,2025-11-26T10:56:43.263609,120,40,Singapore,Firefox,linkedin.com
+user_93949,192.168.197.135,Mobile,ad_2348,2025-11-26T14:31:43.263609,119,44,Mumbai,Firefox,twitter.com
+user_20835,192.168.148.129,Desktop,ad_6083,2025-11-27T09:19:43.263609,75,28,Paris,Edge,direct
+user_31546,192.168.16.142,Tablet,ad_4520,2025-11-27T05:48:43.263609,81,44,London,Safari,twitter.com
+user_86486,192.168.179.175,Desktop,ad_3251,2025-11-26T15:07:43.263609,8,44,Paris,Chrome,linkedin.com
+user_10382,192.168.146.124,Tablet,ad_646,2025-11-27T01:23:43.263609,80,10,Tokyo,Edge,twitter.com
+user_53224,192.168.80.44,Mobile,ad_4262,2025-11-27T02:10:43.263609,78,48,New York,Edge,google.com
+user_50307,192.168.190.208,Desktop,ad_5288,2025-11-27T04:21:43.263609,85,29,Tokyo,Firefox,facebook.com
+user_43898,192.168.154.225,Tablet,ad_5478,2025-11-27T02:28:43.263609,41,17,Singapore,Safari,google.com
+user_39421,192.168.29.30,Mobile,ad_6981,2025-11-26T11:14:43.263609,42,21,New York,Safari,linkedin.com
+user_22829,192.168.2.33,Desktop,ad_1358,2025-11-27T08:00:43.263609,23,25,Tokyo,Safari,facebook.com
+user_86294,192.168.12.70,Mobile,ad_1173,2025-11-26T22:36:43.263609,96,26,Singapore,Safari,linkedin.com
+user_56878,192.168.187.197,Desktop,ad_8816,2025-11-27T01:55:43.263609,23,42,Tokyo,Chrome,twitter.com
+user_87816,192.168.3.138,Desktop,ad_7967,2025-11-27T06:14:43.263609,120,16,Berlin,Safari,twitter.com
+user_34480,192.168.187.246,Mobile,ad_6886,2025-11-27T06:55:43.263609,25,1,New York,Edge,linkedin.com
+user_99346,192.168.185.74,Desktop,ad_2002,2025-11-26T16:53:43.263609,34,43,London,Safari,linkedin.com
+user_43664,192.168.55.82,Tablet,ad_3773,2025-11-26T21:14:43.263609,47,47,London,Safari,facebook.com
+user_57163,192.168.12.77,Desktop,ad_1940,2025-11-27T06:17:43.263609,32,12,Berlin,Chrome,facebook.com
+user_2834,192.168.162.107,Tablet,ad_1427,2025-11-26T22:07:43.263609,110,29,Tokyo,Safari,linkedin.com
+user_61373,192.168.55.208,Tablet,ad_1375,2025-11-27T04:00:43.263609,115,20,Paris,Chrome,linkedin.com
+user_26355,192.168.184.112,Mobile,ad_2357,2025-11-26T22:42:43.263609,100,8,Berlin,Firefox,facebook.com
+user_96491,192.168.218.167,Tablet,ad_8098,2025-11-26T15:38:43.263609,61,49,Tokyo,Edge,direct
+user_50510,192.168.219.141,Tablet,ad_192,2025-11-27T08:47:43.263609,113,9,Berlin,Firefox,linkedin.com
+user_83994,192.168.251.24,Tablet,ad_8472,2025-11-26T12:33:43.263609,75,2,New York,Firefox,twitter.com
+user_27334,192.168.234.111,Desktop,ad_9479,2025-11-26T11:08:43.263609,20,20,Mumbai,Chrome,facebook.com
+user_58764,192.168.217.226,Mobile,ad_1429,2025-11-26T17:27:43.263609,41,31,New York,Edge,twitter.com
+user_94564,192.168.229.247,Desktop,ad_6225,2025-11-26T11:04:43.263609,16,32,Sydney,Edge,facebook.com
+user_53148,192.168.233.208,Desktop,ad_7711,2025-11-27T04:30:43.263609,62,27,Singapore,Edge,facebook.com
+user_31230,192.168.201.171,Desktop,ad_8374,2025-11-26T16:29:43.263609,58,12,Tokyo,Firefox,linkedin.com
+user_53724,192.168.235.115,Desktop,ad_2411,2025-11-26T14:22:43.263609,103,40,Sydney,Safari,google.com
+user_10606,192.168.222.237,Desktop,ad_3638,2025-11-26T22:58:43.263609,22,39,Sydney,Chrome,twitter.com
+user_7469,192.168.172.235,Desktop,ad_5851,2025-11-26T17:37:43.264609,107,11,Tokyo,Edge,facebook.com
+user_65274,192.168.168.42,Mobile,ad_4697,2025-11-26T13:05:43.264609,31,36,Mumbai,Safari,linkedin.com
+user_20158,192.168.102.190,Tablet,ad_2831,2025-11-27T05:29:43.264609,78,7,Sydney,Chrome,google.com
+user_5560,192.168.193.180,Mobile,ad_9063,2025-11-27T08:33:43.264609,84,26,Paris,Edge,direct
+user_91588,192.168.246.146,Desktop,ad_8085,2025-11-27T07:25:43.264609,11,38,Paris,Safari,linkedin.com
+user_66915,192.168.233.209,Desktop,ad_6153,2025-11-26T12:41:43.264609,72,24,Berlin,Safari,direct
+user_54293,192.168.228.234,Mobile,ad_4884,2025-11-27T02:47:43.264609,3,45,Sydney,Chrome,twitter.com
+user_98539,192.168.229.130,Desktop,ad_8818,2025-11-27T00:54:43.264609,19,35,Singapore,Firefox,twitter.com
+user_63098,192.168.36.161,Tablet,ad_4403,2025-11-26T12:41:43.264609,104,25,Tokyo,Firefox,google.com
+user_33001,192.168.62.15,Desktop,ad_3098,2025-11-26T12:10:43.264609,102,15,Berlin,Firefox,linkedin.com
+user_60591,192.168.57.116,Mobile,ad_4150,2025-11-26T20:31:43.264609,21,45,London,Firefox,facebook.com
+user_27778,192.168.231.234,Tablet,ad_1315,2025-11-27T07:40:43.264609,72,28,Singapore,Edge,direct
+user_6911,192.168.95.202,Mobile,ad_1271,2025-11-27T03:40:43.264609,56,8,Singapore,Firefox,linkedin.com
+user_64009,192.168.254.209,Mobile,ad_8102,2025-11-27T04:50:43.264609,118,41,Berlin,Safari,direct
+user_83615,192.168.8.252,Desktop,ad_7055,2025-11-27T09:05:43.264609,111,10,Tokyo,Edge,facebook.com
+user_99783,192.168.64.208,Tablet,ad_4600,2025-11-26T15:40:43.264609,60,3,New York,Firefox,facebook.com
+user_87581,192.168.64.166,Mobile,ad_5736,2025-11-27T06:23:43.264609,2,6,Singapore,Safari,linkedin.com
+user_31094,192.168.72.64,Desktop,ad_4424,2025-11-27T08:51:43.264609,14,6,Singapore,Firefox,linkedin.com
+user_24290,192.168.41.114,Desktop,ad_7046,2025-11-27T05:22:43.264609,15,49,Singapore,Firefox,linkedin.com
+user_5223,192.168.138.79,Mobile,ad_1370,2025-11-26T20:35:43.264609,101,39,Mumbai,Firefox,twitter.com
+user_81497,192.168.72.250,Tablet,ad_6486,2025-11-26T18:33:43.264609,80,33,Mumbai,Chrome,linkedin.com
+user_66637,192.168.216.91,Mobile,ad_4438,2025-11-26T15:52:43.264609,54,44,Paris,Firefox,facebook.com
+user_22607,192.168.252.198,Mobile,ad_4990,2025-11-27T09:33:43.264609,51,11,London,Chrome,facebook.com
+user_75623,192.168.33.218,Desktop,ad_4678,2025-11-27T00:52:43.264609,43,16,Sydney,Chrome,twitter.com
+user_14861,192.168.110.223,Tablet,ad_3793,2025-11-27T10:11:43.264609,20,12,Tokyo,Edge,facebook.com
+user_88532,192.168.31.219,Desktop,ad_6645,2025-11-27T00:30:43.264609,120,35,Sydney,Firefox,direct
+user_56920,192.168.28.57,Desktop,ad_4524,2025-11-26T19:56:43.264609,77,17,Mumbai,Edge,linkedin.com
+user_53166,192.168.153.82,Mobile,ad_4978,2025-11-26T23:56:43.264609,95,45,Singapore,Edge,facebook.com
+user_27123,192.168.27.53,Desktop,ad_4604,2025-11-26T21:38:43.264609,97,27,Berlin,Safari,linkedin.com
+user_15076,192.168.239.120,Desktop,ad_5202,2025-11-26T20:56:43.264609,84,2,London,Safari,google.com
+user_46672,192.168.167.106,Tablet,ad_8932,2025-11-26T15:08:43.264609,24,41,Paris,Edge,direct
+user_57445,192.168.0.39,Tablet,ad_5900,2025-11-27T03:53:43.264609,114,45,Singapore,Firefox,twitter.com
+user_38968,192.168.139.112,Tablet,ad_7112,2025-11-26T17:30:43.264609,79,5,Tokyo,Firefox,facebook.com
+user_87191,192.168.198.241,Tablet,ad_9400,2025-11-27T07:04:43.264609,64,19,Sydney,Chrome,linkedin.com
+user_72695,192.168.34.24,Mobile,ad_1586,2025-11-26T11:55:43.264609,28,42,New York,Edge,facebook.com
+user_10804,192.168.215.149,Desktop,ad_9363,2025-11-27T09:17:43.264609,101,47,Tokyo,Edge,twitter.com
+user_78071,192.168.134.59,Mobile,ad_3669,2025-11-27T06:53:43.264609,7,9,London,Safari,linkedin.com
+user_41227,192.168.152.15,Mobile,ad_1412,2025-11-27T10:10:43.264609,56,25,Sydney,Safari,linkedin.com
+user_37162,192.168.113.216,Tablet,ad_1332,2025-11-26T23:12:43.264609,79,15,Berlin,Firefox,twitter.com
+user_11962,192.168.209.165,Desktop,ad_5049,2025-11-26T10:38:43.264609,13,49,Paris,Firefox,google.com
+user_9784,192.168.67.90,Desktop,ad_8153,2025-11-27T03:43:43.264609,12,33,Singapore,Edge,google.com
+user_79834,192.168.210.126,Mobile,ad_2543,2025-11-27T06:51:43.264609,6,40,Paris,Chrome,google.com
+user_94564,192.168.243.88,Mobile,ad_6384,2025-11-27T04:32:43.264609,53,21,Paris,Safari,twitter.com
+user_76329,192.168.50.151,Desktop,ad_7377,2025-11-26T23:07:43.264609,24,44,London,Edge,facebook.com
+user_43172,192.168.122.118,Mobile,ad_2615,2025-11-26T18:18:43.264609,29,11,Mumbai,Edge,google.com
+user_83337,192.168.164.236,Desktop,ad_3482,2025-11-27T09:33:43.264609,45,42,Tokyo,Firefox,direct
+user_31723,192.168.152.117,Mobile,ad_9600,2025-11-26T18:32:43.264609,89,3,London,Edge,linkedin.com
+user_41479,192.168.114.139,Desktop,ad_6086,2025-11-26T13:37:43.264609,113,45,Mumbai,Edge,direct
+user_51211,192.168.190.105,Mobile,ad_875,2025-11-27T02:20:43.264609,110,42,New York,Chrome,direct
+user_39054,192.168.222.127,Mobile,ad_2413,2025-11-27T06:37:43.264609,16,30,Mumbai,Edge,twitter.com
+user_32508,192.168.165.87,Desktop,ad_8802,2025-11-26T17:19:43.264609,85,5,Tokyo,Safari,twitter.com
+user_36895,192.168.127.186,Desktop,ad_3160,2025-11-26T13:05:43.264609,27,18,Singapore,Safari,linkedin.com
+user_94429,192.168.99.244,Tablet,ad_9200,2025-11-27T05:22:43.264609,1,17,Mumbai,Firefox,twitter.com
+user_23299,192.168.126.174,Mobile,ad_5109,2025-11-27T06:52:43.264609,109,13,Tokyo,Chrome,twitter.com
+user_22149,192.168.236.71,Tablet,ad_6964,2025-11-26T20:02:43.264609,83,34,Sydney,Edge,twitter.com
+user_35647,192.168.73.144,Desktop,ad_4956,2025-11-26T12:46:43.264609,30,34,Tokyo,Chrome,facebook.com
+user_16249,192.168.225.146,Mobile,ad_9934,2025-11-27T01:35:43.264609,114,12,Sydney,Firefox,direct
+user_60998,192.168.95.181,Desktop,ad_5848,2025-11-27T03:34:43.264609,54,31,Tokyo,Edge,linkedin.com
+user_41563,192.168.211.149,Mobile,ad_904,2025-11-26T23:30:43.264609,87,7,New York,Chrome,twitter.com
+user_20717,192.168.116.181,Desktop,ad_9176,2025-11-27T02:03:43.264609,34,23,Tokyo,Safari,facebook.com
+user_97597,192.168.128.209,Mobile,ad_3302,2025-11-26T14:31:43.264609,23,30,Sydney,Edge,google.com
+user_31002,192.168.138.188,Desktop,ad_6765,2025-11-26T16:34:43.264609,35,4,Tokyo,Safari,twitter.com
+user_36349,192.168.81.120,Desktop,ad_9803,2025-11-27T00:36:43.264609,15,11,Paris,Safari,direct
+user_38698,192.168.147.174,Desktop,ad_7686,2025-11-27T00:40:43.264609,42,32,Tokyo,Edge,direct
+user_76997,192.168.33.207,Desktop,ad_346,2025-11-27T04:49:43.264609,65,16,Tokyo,Chrome,direct
+user_63673,192.168.194.81,Tablet,ad_6903,2025-11-27T02:32:43.264609,72,45,Mumbai,Firefox,linkedin.com
+user_70558,192.168.110.0,Mobile,ad_6323,2025-11-26T14:31:43.264609,117,27,Tokyo,Chrome,twitter.com
+user_25957,192.168.150.103,Tablet,ad_3698,2025-11-26T19:41:43.264609,93,35,Berlin,Firefox,facebook.com
+user_32021,192.168.36.33,Tablet,ad_8276,2025-11-27T02:57:43.264609,83,13,Tokyo,Chrome,twitter.com
+user_53659,192.168.230.136,Tablet,ad_8077,2025-11-27T06:32:43.265609,94,30,Mumbai,Firefox,linkedin.com
+user_99158,192.168.146.90,Desktop,ad_2884,2025-11-26T20:21:43.265609,5,41,Paris,Edge,google.com
+user_31508,192.168.146.185,Mobile,ad_2191,2025-11-26T10:38:43.265609,115,24,Paris,Safari,linkedin.com
+user_71855,192.168.206.217,Mobile,ad_9045,2025-11-26T18:37:43.265609,87,47,London,Edge,google.com
+user_31383,192.168.215.240,Tablet,ad_4092,2025-11-26T18:23:43.265609,93,41,Singapore,Chrome,twitter.com
+user_73797,192.168.252.203,Tablet,ad_3568,2025-11-27T02:37:43.265609,98,15,New York,Chrome,direct
+user_47255,192.168.67.124,Tablet,ad_825,2025-11-26T19:46:43.265609,5,3,New York,Edge,google.com
+user_27378,192.168.44.247,Tablet,ad_6642,2025-11-27T07:04:43.265609,74,50,New York,Safari,twitter.com
+user_85081,192.168.227.20,Desktop,ad_847,2025-11-27T00:23:43.265609,82,29,Sydney,Chrome,direct
+user_17858,192.168.196.60,Mobile,ad_4481,2025-11-26T16:52:43.265609,3,28,Tokyo,Firefox,google.com
+user_39314,192.168.175.118,Desktop,ad_5547,2025-11-27T02:08:43.265609,65,19,London,Safari,google.com
+user_52397,192.168.222.87,Tablet,ad_6693,2025-11-27T00:42:43.265609,54,27,London,Edge,direct
+user_90327,192.168.27.5,Desktop,ad_9530,2025-11-27T10:13:43.265609,57,1,Mumbai,Edge,twitter.com
+user_88499,192.168.212.85,Desktop,ad_5650,2025-11-27T00:37:43.265609,114,22,New York,Firefox,google.com
+user_67758,192.168.61.127,Tablet,ad_1818,2025-11-26T12:38:43.265609,39,16,Berlin,Firefox,twitter.com
+user_65816,192.168.154.125,Desktop,ad_4710,2025-11-27T06:22:43.265609,64,40,Berlin,Edge,linkedin.com
+user_50336,192.168.220.185,Desktop,ad_2511,2025-11-26T18:31:43.265609,75,50,Sydney,Safari,direct
+user_90734,192.168.82.196,Mobile,ad_7938,2025-11-27T01:57:43.265609,81,30,London,Edge,direct
+user_36318,192.168.184.214,Mobile,ad_2824,2025-11-27T06:59:43.265609,64,44,Paris,Safari,twitter.com
+user_18964,192.168.89.122,Mobile,ad_8995,2025-11-26T17:43:43.265609,79,39,Tokyo,Safari,facebook.com
+user_19195,192.168.173.46,Mobile,ad_9507,2025-11-26T15:34:43.265609,57,21,New York,Edge,direct
+user_25746,192.168.203.108,Tablet,ad_2096,2025-11-26T23:06:43.265609,62,29,Singapore,Firefox,linkedin.com
+user_32867,192.168.154.128,Mobile,ad_608,2025-11-27T10:12:43.265609,97,32,Sydney,Firefox,google.com
+user_29028,192.168.244.19,Tablet,ad_1689,2025-11-26T14:11:43.265609,97,9,Tokyo,Chrome,twitter.com
+user_57224,192.168.65.217,Desktop,ad_3534,2025-11-26T14:29:43.265609,3,32,New York,Edge,linkedin.com
+user_85994,192.168.153.45,Tablet,ad_5857,2025-11-26T20:28:43.265609,107,37,Sydney,Edge,twitter.com
+user_88862,192.168.221.40,Desktop,ad_5293,2025-11-26T18:17:43.265609,94,36,Berlin,Firefox,direct
+user_50161,192.168.244.25,Tablet,ad_2903,2025-11-26T23:55:43.265609,70,11,Mumbai,Safari,facebook.com
+user_59357,192.168.64.112,Tablet,ad_4715,2025-11-27T06:35:43.265609,56,24,New York,Edge,linkedin.com
+user_71976,192.168.134.87,Desktop,ad_1378,2025-11-26T11:50:43.265609,87,4,Singapore,Firefox,google.com
+user_37070,192.168.199.124,Desktop,ad_3747,2025-11-27T02:46:43.265609,67,26,Singapore,Chrome,twitter.com
+user_88671,192.168.32.178,Desktop,ad_7678,2025-11-26T12:42:43.265609,61,18,Tokyo,Chrome,google.com
+user_79459,192.168.232.163,Mobile,ad_1410,2025-11-26T11:16:43.265609,99,49,Tokyo,Chrome,facebook.com
+user_12206,192.168.75.0,Mobile,ad_2697,2025-11-26T21:50:43.265609,102,45,New York,Safari,facebook.com
+user_56760,192.168.115.75,Desktop,ad_5306,2025-11-27T05:11:43.265609,115,35,Berlin,Safari,direct
+user_24742,192.168.195.162,Mobile,ad_8949,2025-11-26T16:14:43.265609,36,39,Paris,Firefox,google.com
+user_45380,192.168.252.251,Desktop,ad_6275,2025-11-26T13:05:43.265609,28,16,Tokyo,Safari,google.com
+user_82192,192.168.183.255,Mobile,ad_7424,2025-11-27T03:13:43.265609,38,6,Sydney,Safari,twitter.com
+user_94719,192.168.58.187,Mobile,ad_3465,2025-11-27T07:25:43.265609,76,41,Berlin,Safari,linkedin.com
+user_17880,192.168.53.16,Tablet,ad_2082,2025-11-26T12:28:43.265609,59,32,Tokyo,Firefox,linkedin.com
+user_58482,192.168.200.33,Tablet,ad_7103,2025-11-27T09:10:43.265609,64,35,Paris,Edge,direct
+user_10812,192.168.109.103,Desktop,ad_7140,2025-11-26T15:16:43.265609,39,10,New York,Safari,direct
+user_87999,192.168.59.139,Tablet,ad_9150,2025-11-27T01:50:43.265609,47,7,Paris,Firefox,twitter.com
+user_91988,192.168.190.75,Tablet,ad_8268,2025-11-27T00:53:43.265609,105,50,New York,Safari,twitter.com
+user_51392,192.168.142.251,Desktop,ad_2030,2025-11-27T02:06:43.265609,99,15,Mumbai,Safari,google.com
+user_33042,192.168.114.99,Tablet,ad_7364,2025-11-27T04:07:43.265609,18,39,Sydney,Edge,direct
+user_58284,192.168.58.41,Mobile,ad_1629,2025-11-26T14:31:43.265609,8,8,London,Firefox,twitter.com
+user_30023,192.168.247.98,Mobile,ad_8681,2025-11-27T03:46:43.265609,80,17,Mumbai,Edge,google.com
+user_13335,192.168.206.238,Desktop,ad_8850,2025-11-27T09:33:43.265609,71,28,New York,Firefox,twitter.com
+user_30336,192.168.168.131,Mobile,ad_8956,2025-11-26T22:12:43.265609,118,23,Singapore,Safari,facebook.com
+user_62821,192.168.133.176,Tablet,ad_4165,2025-11-26T22:23:43.265609,105,41,Mumbai,Edge,direct
+user_19690,192.168.75.209,Mobile,ad_1742,2025-11-26T18:43:43.265609,21,45,Berlin,Safari,direct
+user_99440,192.168.181.78,Mobile,ad_9413,2025-11-27T00:44:43.265609,100,3,Tokyo,Edge,linkedin.com
+user_37329,192.168.77.60,Desktop,ad_7944,2025-11-27T05:25:43.265609,111,48,New York,Firefox,linkedin.com
+user_46282,192.168.229.236,Tablet,ad_267,2025-11-27T00:36:43.265609,24,11,Mumbai,Edge,linkedin.com
+user_60892,192.168.153.206,Desktop,ad_4492,2025-11-27T06:16:43.265609,82,50,Paris,Edge,google.com
+user_93675,192.168.117.228,Desktop,ad_9155,2025-11-27T00:50:43.265609,113,15,New York,Safari,google.com
+user_35829,192.168.187.107,Tablet,ad_7106,2025-11-27T08:33:43.265609,112,38,New York,Chrome,facebook.com
+user_36771,192.168.205.51,Desktop,ad_7291,2025-11-26T15:21:43.265609,61,44,New York,Edge,direct
+user_61256,192.168.124.235,Tablet,ad_4625,2025-11-26T16:16:43.265609,42,29,Berlin,Safari,google.com
+user_52098,192.168.166.86,Desktop,ad_8441,2025-11-27T03:09:43.265609,32,33,Mumbai,Safari,google.com
+user_11877,192.168.156.132,Desktop,ad_8412,2025-11-26T17:38:43.265609,10,7,Singapore,Chrome,linkedin.com
+user_12445,192.168.50.204,Desktop,ad_175,2025-11-27T10:17:43.265609,5,31,New York,Chrome,twitter.com
+user_59679,192.168.190.72,Tablet,ad_3953,2025-11-26T23:15:43.265609,115,26,Mumbai,Safari,twitter.com
+user_47713,192.168.2.203,Tablet,ad_7803,2025-11-26T11:09:43.265609,7,19,Sydney,Edge,linkedin.com
+user_24525,192.168.108.35,Mobile,ad_6877,2025-11-27T10:12:43.265609,34,16,Mumbai,Safari,twitter.com
+user_74325,192.168.37.44,Mobile,ad_8064,2025-11-26T21:05:43.265609,19,48,London,Safari,google.com
+user_91157,192.168.165.108,Desktop,ad_6070,2025-11-26T20:07:43.265609,44,50,Singapore,Safari,direct
+user_25098,192.168.123.203,Mobile,ad_3586,2025-11-26T16:29:43.265609,27,46,Mumbai,Chrome,facebook.com
+user_65060,192.168.12.70,Desktop,ad_4230,2025-11-26T16:49:43.266615,116,27,Mumbai,Firefox,direct
+user_92993,192.168.21.78,Mobile,ad_3858,2025-11-27T03:23:43.266615,40,42,Paris,Safari,twitter.com
+user_47076,192.168.205.18,Desktop,ad_613,2025-11-27T08:29:43.266615,49,13,Paris,Edge,facebook.com
+user_83992,192.168.45.57,Tablet,ad_7394,2025-11-27T09:04:43.266615,60,5,New York,Edge,direct
+user_29680,192.168.122.114,Mobile,ad_8097,2025-11-27T03:00:43.266615,44,42,Paris,Firefox,facebook.com
+user_21891,192.168.128.13,Tablet,ad_6643,2025-11-27T02:07:43.266615,82,13,Paris,Chrome,linkedin.com
+user_3469,192.168.118.50,Mobile,ad_2687,2025-11-27T03:07:43.266615,26,39,New York,Firefox,google.com
+user_77167,192.168.94.215,Desktop,ad_2312,2025-11-27T05:31:43.266615,120,15,New York,Edge,twitter.com
+user_43641,192.168.236.243,Tablet,ad_2735,2025-11-26T18:58:43.266615,118,15,New York,Firefox,linkedin.com
+user_81290,192.168.10.239,Tablet,ad_4530,2025-11-26T19:12:43.266615,29,9,Tokyo,Safari,facebook.com
+user_34617,192.168.194.236,Mobile,ad_2199,2025-11-26T20:01:43.266615,8,17,Paris,Edge,facebook.com
+user_66167,192.168.207.143,Mobile,ad_9861,2025-11-27T07:06:43.266615,117,27,Tokyo,Safari,direct
+user_81739,192.168.140.4,Tablet,ad_8777,2025-11-27T04:45:43.266615,21,41,Paris,Safari,twitter.com
+user_1748,192.168.235.24,Desktop,ad_702,2025-11-26T22:42:43.266615,51,24,Sydney,Safari,twitter.com
+user_41449,192.168.216.205,Tablet,ad_232,2025-11-26T20:03:43.266615,16,49,Singapore,Chrome,google.com
+user_90207,192.168.81.232,Tablet,ad_5186,2025-11-27T04:03:43.266615,81,26,London,Chrome,direct
+user_91856,192.168.155.7,Mobile,ad_3309,2025-11-26T22:56:43.266615,99,34,Paris,Chrome,twitter.com
+user_33102,192.168.70.152,Mobile,ad_1208,2025-11-26T12:01:43.266615,12,22,New York,Safari,direct
+user_35438,192.168.216.53,Desktop,ad_4436,2025-11-26T11:14:43.266615,92,37,London,Edge,facebook.com
+user_65825,192.168.199.113,Mobile,ad_9325,2025-11-26T17:22:43.266615,93,44,Sydney,Edge,twitter.com
+user_19686,192.168.126.6,Mobile,ad_7695,2025-11-26T22:04:43.266615,79,28,Singapore,Chrome,direct
+user_62370,192.168.116.30,Desktop,ad_2932,2025-11-27T02:13:43.266615,108,26,Berlin,Edge,direct
+user_62572,192.168.55.158,Mobile,ad_3858,2025-11-26T20:18:43.266615,106,36,London,Edge,direct
+user_50472,192.168.148.9,Desktop,ad_5670,2025-11-27T00:52:43.266615,98,40,Paris,Safari,linkedin.com
+user_19936,192.168.188.83,Desktop,ad_3577,2025-11-26T17:25:43.266615,70,30,Tokyo,Chrome,twitter.com
+user_23707,192.168.60.31,Desktop,ad_9235,2025-11-27T02:17:43.266615,78,20,Sydney,Firefox,linkedin.com
+user_64955,192.168.125.116,Desktop,ad_5163,2025-11-26T11:05:43.266615,27,3,London,Edge,facebook.com
+user_60713,192.168.189.213,Tablet,ad_1823,2025-11-27T03:14:43.266615,49,44,Berlin,Chrome,direct
+user_46022,192.168.243.238,Tablet,ad_3294,2025-11-27T06:13:43.266615,83,21,Singapore,Safari,twitter.com
+user_82128,192.168.111.76,Mobile,ad_3878,2025-11-26T11:48:43.266615,64,18,Berlin,Edge,google.com
+user_91839,192.168.146.142,Tablet,ad_3964,2025-11-26T11:50:43.266615,33,28,Mumbai,Edge,facebook.com
+user_67178,192.168.240.75,Tablet,ad_2761,2025-11-26T11:15:43.266615,114,20,Sydney,Firefox,direct
+user_83850,192.168.168.120,Tablet,ad_3809,2025-11-26T16:00:43.266615,106,4,Sydney,Edge,linkedin.com
+user_43162,192.168.12.35,Mobile,ad_9186,2025-11-26T22:28:43.266615,58,42,Paris,Edge,google.com
+user_30123,192.168.251.72,Tablet,ad_6311,2025-11-27T04:43:43.266615,2,19,Mumbai,Chrome,direct
+user_69006,192.168.87.32,Desktop,ad_3860,2025-11-26T19:50:43.266615,33,16,Paris,Chrome,direct
+user_61443,192.168.186.130,Tablet,ad_1214,2025-11-26T13:58:43.266615,19,45,Sydney,Safari,linkedin.com
+user_30339,192.168.82.229,Tablet,ad_282,2025-11-27T08:20:43.266615,39,33,Singapore,Chrome,direct
+user_44810,192.168.46.139,Tablet,ad_1375,2025-11-26T11:26:43.266615,20,21,Tokyo,Safari,linkedin.com
+user_31829,192.168.187.197,Mobile,ad_9992,2025-11-27T07:16:43.266615,47,29,Berlin,Edge,facebook.com
+user_40668,192.168.67.17,Mobile,ad_4466,2025-11-27T06:58:43.266615,12,12,Paris,Chrome,twitter.com
+user_12089,192.168.64.76,Desktop,ad_8354,2025-11-26T22:13:43.266615,92,26,New York,Safari,twitter.com
+user_77828,192.168.178.57,Desktop,ad_9834,2025-11-26T16:18:43.266615,96,38,Paris,Firefox,facebook.com
+user_2426,192.168.98.179,Tablet,ad_2724,2025-11-26T15:54:43.266615,113,26,Paris,Chrome,linkedin.com
+user_1312,192.168.187.132,Mobile,ad_3558,2025-11-26T14:24:43.266615,21,47,Tokyo,Firefox,facebook.com
+user_11642,192.168.20.185,Tablet,ad_2524,2025-11-26T17:53:43.266615,115,12,Tokyo,Safari,linkedin.com
+user_68702,192.168.158.231,Mobile,ad_9841,2025-11-27T09:27:43.266615,24,30,London,Edge,twitter.com
+user_16301,192.168.85.5,Mobile,ad_3903,2025-11-27T04:53:43.266615,50,38,Mumbai,Safari,google.com
+user_52276,192.168.178.191,Mobile,ad_5962,2025-11-26T11:37:43.266615,38,35,Berlin,Edge,direct
+user_55430,192.168.209.19,Desktop,ad_961,2025-11-26T23:31:43.266615,90,11,Singapore,Chrome,linkedin.com
+user_11822,192.168.160.188,Mobile,ad_6055,2025-11-27T07:52:43.266615,6,41,London,Chrome,linkedin.com
+user_69917,192.168.237.80,Tablet,ad_3219,2025-11-26T20:41:43.266615,86,24,Paris,Chrome,facebook.com
+user_16418,192.168.81.53,Desktop,ad_2829,2025-11-27T09:45:43.266615,66,34,Berlin,Chrome,twitter.com
+user_97526,192.168.167.230,Mobile,ad_6769,2025-11-26T23:08:43.266615,98,38,Berlin,Chrome,direct
+user_19376,192.168.37.242,Mobile,ad_3869,2025-11-26T11:58:43.266615,39,34,London,Chrome,twitter.com
+user_36289,192.168.110.238,Desktop,ad_6385,2025-11-27T08:26:43.266615,8,25,Berlin,Safari,facebook.com
+user_48211,192.168.20.159,Tablet,ad_4120,2025-11-26T21:55:43.266615,51,26,Singapore,Safari,linkedin.com
+user_50876,192.168.105.120,Tablet,ad_2848,2025-11-26T19:07:43.266615,87,4,Sydney,Firefox,linkedin.com
+user_82563,192.168.119.54,Mobile,ad_5301,2025-11-26T17:13:43.266615,108,14,Paris,Firefox,direct
+user_26783,192.168.0.207,Desktop,ad_8372,2025-11-26T12:58:43.266615,66,31,Paris,Edge,direct
+user_53916,192.168.36.4,Desktop,ad_1651,2025-11-26T14:53:43.266615,13,48,London,Chrome,twitter.com
+user_25547,192.168.132.190,Mobile,ad_229,2025-11-26T14:25:43.266615,40,34,Tokyo,Firefox,facebook.com
+user_75750,192.168.246.143,Desktop,ad_3632,2025-11-27T09:13:43.266615,24,4,Paris,Chrome,google.com
+user_41842,192.168.205.70,Tablet,ad_863,2025-11-26T13:26:43.266615,42,9,Paris,Safari,twitter.com
+user_60649,192.168.45.149,Desktop,ad_4074,2025-11-27T02:34:43.266615,66,50,Sydney,Firefox,google.com
+user_39790,192.168.221.56,Mobile,ad_1881,2025-11-26T22:10:43.266615,119,2,Paris,Firefox,google.com
+user_8263,192.168.81.211,Desktop,ad_8887,2025-11-26T14:48:43.266615,96,33,New York,Firefox,facebook.com
+user_64049,192.168.115.33,Mobile,ad_4319,2025-11-26T14:13:43.267610,60,44,London,Firefox,google.com
+user_97088,192.168.50.223,Mobile,ad_2652,2025-11-26T20:09:43.267610,117,35,Berlin,Edge,google.com
+user_7002,192.168.184.74,Desktop,ad_4200,2025-11-27T06:14:43.267610,17,6,Sydney,Chrome,direct
+user_76674,192.168.57.84,Mobile,ad_8394,2025-11-26T11:02:43.267610,33,7,Sydney,Edge,google.com
+user_66003,192.168.15.80,Desktop,ad_8567,2025-11-27T09:53:43.267610,64,39,London,Chrome,twitter.com
+user_55316,192.168.183.161,Desktop,ad_207,2025-11-26T18:00:43.267610,54,26,London,Edge,linkedin.com
+user_75342,192.168.75.170,Mobile,ad_1972,2025-11-26T16:07:43.267610,73,42,New York,Edge,facebook.com
+user_34603,192.168.27.158,Mobile,ad_9929,2025-11-26T16:58:43.267610,46,18,Berlin,Safari,facebook.com
+user_50759,192.168.100.189,Desktop,ad_9094,2025-11-26T13:44:43.267610,21,12,London,Firefox,google.com
+user_76337,192.168.107.219,Mobile,ad_8428,2025-11-27T03:03:43.267610,117,38,Singapore,Edge,direct
+user_55831,192.168.140.233,Mobile,ad_6007,2025-11-26T20:47:43.267610,40,3,Singapore,Edge,google.com
+user_31039,192.168.250.227,Tablet,ad_4851,2025-11-26T14:02:43.267610,113,8,Tokyo,Edge,linkedin.com
+user_78312,192.168.161.2,Desktop,ad_7146,2025-11-27T10:17:43.267610,24,48,New York,Edge,direct
+user_3827,192.168.194.209,Mobile,ad_3230,2025-11-27T09:59:43.267610,47,48,Sydney,Safari,direct
+user_36663,192.168.21.191,Desktop,ad_3445,2025-11-27T09:30:43.267610,68,19,Berlin,Chrome,google.com
+user_52688,192.168.254.218,Tablet,ad_6455,2025-11-27T04:45:43.267610,90,41,Singapore,Firefox,direct
+user_18955,192.168.152.41,Mobile,ad_592,2025-11-27T00:07:43.267610,31,50,London,Chrome,linkedin.com
+user_8638,192.168.150.108,Desktop,ad_7560,2025-11-26T13:04:43.267610,3,33,Berlin,Safari,twitter.com
+user_50120,192.168.110.207,Desktop,ad_9452,2025-11-27T03:21:43.267610,62,15,Paris,Firefox,direct
+user_73630,192.168.8.180,Mobile,ad_3647,2025-11-27T00:23:43.267610,62,18,Tokyo,Safari,google.com
+user_55081,192.168.150.198,Mobile,ad_9670,2025-11-26T14:59:43.267610,43,41,Paris,Safari,direct
+user_4504,192.168.180.168,Tablet,ad_7816,2025-11-26T21:04:43.267610,43,23,New York,Safari,linkedin.com
+user_20971,192.168.45.71,Desktop,ad_3910,2025-11-26T18:51:43.267610,56,32,Singapore,Safari,facebook.com
+user_69476,192.168.191.73,Tablet,ad_220,2025-11-26T15:16:43.267610,21,40,Tokyo,Edge,google.com
+user_89318,192.168.80.222,Desktop,ad_7332,2025-11-27T06:07:43.267610,51,40,Tokyo,Firefox,facebook.com
+user_23768,192.168.222.238,Mobile,ad_1769,2025-11-26T16:57:43.267610,66,31,Tokyo,Chrome,google.com
+user_88903,192.168.89.27,Mobile,ad_7668,2025-11-27T02:10:43.267610,96,47,Mumbai,Edge,facebook.com
+user_20020,192.168.160.19,Tablet,ad_6160,2025-11-26T20:09:43.267610,31,2,Paris,Firefox,direct
+user_44983,192.168.66.127,Mobile,ad_4035,2025-11-26T20:36:43.267610,86,30,Paris,Edge,facebook.com
+user_60318,192.168.121.233,Tablet,ad_3918,2025-11-27T02:08:43.267610,44,35,Paris,Safari,direct
+user_91366,192.168.236.141,Desktop,ad_3087,2025-11-27T03:04:43.267610,105,7,Berlin,Firefox,google.com
+user_37786,192.168.237.238,Tablet,ad_7739,2025-11-26T11:28:43.267610,42,29,Tokyo,Safari,linkedin.com
+user_57522,192.168.22.210,Mobile,ad_6462,2025-11-27T01:49:43.267610,84,40,Singapore,Firefox,direct
+user_21829,192.168.92.99,Tablet,ad_6114,2025-11-26T17:35:43.267610,12,39,Tokyo,Firefox,facebook.com
+user_61185,192.168.21.11,Mobile,ad_2690,2025-11-26T11:50:43.267610,6,15,London,Firefox,linkedin.com
+user_44107,192.168.77.150,Desktop,ad_5365,2025-11-26T23:53:43.267610,63,44,London,Chrome,twitter.com
+user_26247,192.168.194.241,Tablet,ad_2314,2025-11-27T07:37:43.267610,23,40,Singapore,Firefox,facebook.com
+user_94099,192.168.95.59,Mobile,ad_3030,2025-11-27T01:56:43.267610,92,50,London,Safari,direct
+user_38356,192.168.254.197,Desktop,ad_5187,2025-11-26T17:25:43.267610,13,30,Sydney,Edge,twitter.com
+user_43184,192.168.148.122,Mobile,ad_2845,2025-11-26T15:51:43.267610,2,33,Singapore,Edge,direct
+user_81094,192.168.155.188,Tablet,ad_3326,2025-11-27T00:43:43.267610,73,24,Paris,Chrome,linkedin.com
+user_57340,192.168.47.162,Mobile,ad_754,2025-11-26T12:53:43.267610,51,5,Paris,Chrome,google.com
+user_5991,192.168.195.205,Tablet,ad_1971,2025-11-26T15:33:43.267610,20,42,Paris,Safari,linkedin.com
+user_28059,192.168.88.210,Mobile,ad_9059,2025-11-26T15:04:43.267610,106,4,Paris,Edge,google.com
+user_6383,192.168.85.81,Desktop,ad_8721,2025-11-26T17:34:43.268239,72,17,Tokyo,Edge,facebook.com
+user_22896,192.168.41.41,Tablet,ad_8345,2025-11-26T22:40:43.268239,36,13,Tokyo,Edge,direct
+user_73444,192.168.226.253,Desktop,ad_3272,2025-11-26T18:51:43.268239,7,19,Berlin,Chrome,linkedin.com
+user_9369,192.168.93.6,Mobile,ad_2639,2025-11-27T07:12:43.268239,20,46,London,Chrome,facebook.com
+user_92405,192.168.152.129,Mobile,ad_7805,2025-11-26T15:44:43.268239,43,39,Singapore,Chrome,linkedin.com
+user_94193,192.168.88.143,Mobile,ad_8338,2025-11-26T16:58:43.268239,6,22,New York,Chrome,direct

@@ -1,0 +1,1 @@
+{"total_records": 100, "fraud_count": 38, "suspicious_count": 21, "real_count": 41, "fraud_data": [{"user_id": "7329", "ip_address": "164.225.122.204", "device_type": "mobile", "ad_id": "768376", "click_timestamp": 

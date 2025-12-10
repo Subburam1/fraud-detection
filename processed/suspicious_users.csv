@@ -1,0 +1,6 @@
+user_id,ip_address,device_type,ad_id,click_timestamp,click_duration_sec,number_of_clicks_last_1_hour,location,browser_agent,referrer_domain
+9670,141.190.52.167,desktop,830583,2025-11-25 10:30:07,52.53,17,Andersonstad,Mozilla/5.0 (compatible; MSIE 5.0; Windows NT 5.2; Trident/5.0),google.com
+7329,164.225.122.204,mobile,768376,2025-11-23 18:17:07,88.8,34,Fullermouth,Mozilla/5.0 (compatible; MSIE 9.0; Windows NT 6.2; Trident/4.0),facebook.com
+9233,45.70.153.189,mobile,813697,2025-11-24 17:35:07,28.65,16,Williamsburgh,Mozilla/5.0 (compatible; MSIE 5.0; Windows NT 10.0; Trident/3.1),google.com
+1099,105.180.202.224,mobile,335540,2025-11-25 15:38:07,32.92,15,Adamshaven,Mozilla/5.0 (Macintosh; U; PPC Mac OS X 10_6_7; rv:1.9.6.20) Gecko/2022-05-17 03:38:44 Firefox/3.6.8,news.com
+6737,108.32.4.198,desktop,244585,2025-11-24 12:36:07,103.3,33,Port Shannon,"Mozilla/5.0 (iPhone; CPU iPhone OS 9_3_6 like Mac OS X) AppleWebKit/531.1 (KHTML, like Gecko) CriOS/14.0.895.0 Mobile/50E056 Safari/531.1",news.com

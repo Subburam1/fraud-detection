@@ -1,0 +1,415 @@
+{% extends "base.html" %}
+
+{% block title %}Fraud Detection Results{% endblock %}
+
+{% block head %}
+<link rel="stylesheet" href="https://cdn.datatables.net/1.13.4/css/dataTables.bootstrap5.min.css">
+<style>
+    .stat-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .stat-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+    .fraud-bg { background-color: #dc3545; color: white; }
+    .suspicious-bg { background-color: #ffc107; color: black; }
+    .real-bg { background-color: #28a745; color: white; }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2><i class="fas fa-chart-bar"></i> Fraud Detection Results</h2>
+    <button class="btn btn-outline-primary" id="spark-ui-btn">
+        <i class="fas fa-external-link-alt"></i> Open Spark Monitoring Dashboard
+    </button>
+</div>
+
+<!-- Summary Cards -->
+<div class="row mb-4">
+    <div class="col-md-3 mb-3">
+        <div class="card stat-card text-center fraud-bg shadow">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-exclamation-triangle"></i> FRAUD</h5>
+                <h2>{{ result.fraud_count }}</h2>
+                <p class="card-text">Flagged Records</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3 mb-3">
+        <div class="card stat-card text-center suspicious-bg shadow">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-question-circle"></i> SUSPICIOUS</h5>
+                <h2>{{ result.suspicious_count }}</h2>
+                <p class="card-text">Flagged Records</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3 mb-3">
+        <div class="card stat-card text-center real-bg shadow">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-check-circle"></i> REAL</h5>
+                <h2>{{ result.real_count }}</h2>
+                <p class="card-text">Verified Records</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3 mb-3">
+        <div class="card stat-card text-center bg-secondary text-white shadow">
+            <div class="card-body">
+                <h5 class="card-title"><i class="fas fa-database"></i> TOTAL</h5>
+                <h2>{{ result.total_records }}</h2>
+                <p class="card-text">Processed Records</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Charts Section -->
+<div class="row mb-4">
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-header">
+                <h5 class="mb-0"><i class="fas fa-chart-pie"></i> Distribution Overview</h5>
+            </div>
+            <div class="card-body">
+                <canvas id="distributionChart" height="100"></canvas>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-header">
+                <h5 class="mb-0"><i class="fas fa-chart-bar"></i> Top Flagged IPs</h5>
+            </div>
+            <div class="card-body">
+                <canvas id="topIPsChart" height="100"></canvas>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mb-4">
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-header">
+                <h5 class="mb-0"><i class="fas fa-mobile-alt"></i> Device Type Distribution</h5>
+            </div>
+            <div class="card-body">
+                <canvas id="deviceChart" height="100"></canvas>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-header">
+                <h5 class="mb-0"><i class="fas fa-download"></i> Export Data</h5>
+            </div>
+            <div class="card-body">
+                <div class="d-grid gap-2">
+                    <a href="/export/fraud/{{ filename }}" class="btn btn-danger">
+                        <i class="fas fa-file-csv"></i> Download Fraud Users (CSV)
+                    </a>
+                    <a href="/export/suspicious/{{ filename }}" class="btn btn-warning">
+                        <i class="fas fa-file-csv"></i> Download Suspicious Users (CSV)
+                    </a>
+                    <a href="/export/real/{{ filename }}" class="btn btn-success">
+                        <i class="fas fa-file-csv"></i> Download Real Users (CSV)
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Detailed Results Table -->
+<div class="card shadow mb-4">
+    <div class="card-header">
+        <h5 class="mb-0"><i class="fas fa-table"></i> Detailed Fraud Detection Results</h5>
+    </div>
+    <div class="card-body">
+        <!-- Nav tabs -->
+        <ul class="nav nav-tabs mb-3" id="resultTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="fraud-tab" data-bs-toggle="tab" data-bs-target="#fraud" type="button" role="tab">
+                    <i class="fas fa-exclamation-triangle text-danger"></i> Fraud (<span id="fraud-count">{{ result.fraud_data|length }}</span>)
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="suspicious-tab" data-bs-toggle="tab" data-bs-target="#suspicious" type="button" role="tab">
+                    <i class="fas fa-question-circle text-warning"></i> Suspicious (<span id="suspicious-count">{{ result.suspicious_data|length }}</span>)
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="real-tab" data-bs-toggle="tab" data-bs-target="#real" type="button" role="tab">
+                    <i class="fas fa-check-circle text-success"></i> Real (<span id="real-count">{{ result.real_data|length }}</span>)
+                </button>
+            </li>
+        </ul>
+        
+        <!-- Tab panes -->
+        <div class="tab-content">
+            <div class="tab-pane fade show active" id="fraud" role="tabpanel">
+                <div class="table-responsive">
+                    <table id="fraudTable" class="table table-striped table-hover dt-responsive nowrap" width="100%">
+                        <thead class="table-danger">
+                            <tr>
+                                <th>User ID</th>
+                                <th>IP Address</th>
+                                <th>Device Type</th>
+                                <th>Click Duration (sec)</th>
+                                <th>Clicks Last Hour</th>
+                                <th>Location</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for record in result.fraud_data %}
+                            <tr>
+                                <td>{{ record.user_id }}</td>
+                                <td>{{ record.ip_address }}</td>
+                                <td>{{ record.device_type }}</td>
+                                <td>{{ record.click_duration_sec }}</td>
+                                <td>{{ record.number_of_clicks_last_1_hour }}</td>
+                                <td>{{ record.location }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="tab-pane fade" id="suspicious" role="tabpanel">
+                <div class="table-responsive">
+                    <table id="suspiciousTable" class="table table-striped table-hover dt-responsive nowrap" width="100%">
+                        <thead class="table-warning">
+                            <tr>
+                                <th>User ID</th>
+                                <th>IP Address</th>
+                                <th>Device Type</th>
+                                <th>Click Duration (sec)</th>
+                                <th>Clicks Last Hour</th>
+                                <th>Location</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for record in result.suspicious_data %}
+                            <tr>
+                                <td>{{ record.user_id }}</td>
+                                <td>{{ record.ip_address }}</td>
+                                <td>{{ record.device_type }}</td>
+                                <td>{{ record.click_duration_sec }}</td>
+                                <td>{{ record.number_of_clicks_last_1_hour }}</td>
+                                <td>{{ record.location }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="tab-pane fade" id="real" role="tabpanel">
+                <div class="table-responsive">
+                    <table id="realTable" class="table table-striped table-hover dt-responsive nowrap" width="100%">
+                        <thead class="table-success">
+                            <tr>
+                                <th>User ID</th>
+                                <th>IP Address</th>
+                                <th>Device Type</th>
+                                <th>Click Duration (sec)</th>
+                                <th>Clicks Last Hour</th>
+                                <th>Location</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for record in result.real_data %}
+                            <tr>
+                                <td>{{ record.user_id }}</td>
+                                <td>{{ record.ip_address }}</td>
+                                <td>{{ record.device_type }}</td>
+                                <td>{{ record.click_duration_sec }}</td>
+                                <td>{{ record.number_of_clicks_last_1_hour }}</td>
+                                <td>{{ record.location }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Hidden divs to store JSON data for charts -->
+<div id="top-flagged-ips-data" style="display: none;">{{ result.top_flagged_ips | tojson | safe }}</div>
+<div id="device-fraud-distribution-data" style="display: none;">{{ result.device_fraud_distribution | tojson | safe }}</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.datatables.net/1.13.4/js/jquery.dataTables.min.js"></script>
+<script src="https://cdn.datatables.net/1.13.4/js/dataTables.bootstrap5.min.js"></script>
+<script>
+$(document).ready(function() {
+    // Initialize DataTables
+    $('#fraudTable').DataTable({
+        responsive: true,
+        pageLength: 10,
+        order: [[ 4, 'desc' ]]
+    });
+    
+    $('#suspiciousTable').DataTable({
+        responsive: true,
+        pageLength: 10,
+        order: [[ 4, 'desc' ]]
+    });
+    
+    $('#realTable').DataTable({
+        responsive: true,
+        pageLength: 10,
+        order: [[ 4, 'desc' ]]
+    });
+    
+    // Initialize charts after page load
+    $(document).ready(function() {
+        initializeCharts();
+    });
+    
+    function initializeCharts() {
+        // Initialize Distribution Chart
+        var ctx1 = document.getElementById('distributionChart').getContext('2d');
+        var distributionChart = new Chart(ctx1, {
+            type: 'bar',
+            data: {
+                labels: ['Fraud', 'Suspicious', 'Real'],
+                datasets: [{
+                    label: 'Number of Records',
+                    data: [parseInt('{{ result.fraud_count }}'), parseInt('{{ result.suspicious_count }}'), parseInt('{{ result.real_count }}')],
+                    backgroundColor: [
+                        'rgba(220, 53, 69, 0.7)',
+                        'rgba(255, 193, 7, 0.7)',
+                        'rgba(40, 167, 69, 0.7)'
+                    ],
+                    borderColor: [
+                        'rgba(220, 53, 69, 1)',
+                        'rgba(255, 193, 7, 1)',
+                        'rgba(40, 167, 69, 1)'
+                    ],
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: {
+                            precision: 0
+                        }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        display: false
+                    }
+                }
+            }
+        });
+        
+        // Initialize Top IPs Chart
+        var ctx2 = document.getElementById('topIPsChart').getContext('2d');
+        // Get data from hidden div
+        var topFlaggedIPsData = JSON.parse(document.getElementById('top-flagged-ips-data').textContent);
+        
+        // Prepare data for Top IPs chart
+        var topIPsLabels = [];
+        var topIPsData = [];
+        for (var i = 0; i < topFlaggedIPsData.length; i++) {
+            topIPsLabels.push(topFlaggedIPsData[i].ip_address);
+            topIPsData.push(topFlaggedIPsData[i].fraud_count);
+        }
+        
+        var topIPsChart = new Chart(ctx2, {
+            type: 'bar',
+            data: {
+                labels: topIPsLabels,
+                datasets: [{
+                    label: 'Fraud Count',
+                    data: topIPsData,
+                    backgroundColor: 'rgba(220, 53, 69, 0.7)',
+                    borderColor: 'rgba(220, 53, 69, 1)',
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: {
+                            precision: 0
+                        }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        display: false
+                    }
+                }
+            }
+        });
+        
+        // Initialize Device Type Chart
+        var ctx3 = document.getElementById('deviceChart').getContext('2d');
+        // Get data from hidden div
+        var deviceFraudDistributionData = JSON.parse(document.getElementById('device-fraud-distribution-data').textContent);
+        
+        // Prepare data for Device Type chart
+        var deviceLabels = [];
+        var deviceData = [];
+        for (var i = 0; i < deviceFraudDistributionData.length; i++) {
+            deviceLabels.push(deviceFraudDistributionData[i].device_type);
+            deviceData.push(deviceFraudDistributionData[i].count);
+        }
+        
+        var deviceChart = new Chart(ctx3, {
+            type: 'pie',
+            data: {
+                labels: deviceLabels,
+                datasets: [{
+                    label: 'Count',
+                    data: deviceData,
+                    backgroundColor: [
+                        'rgba(255, 99, 132, 0.7)',
+                        'rgba(54, 162, 235, 0.7)',
+                        'rgba(255, 205, 86, 0.7)',
+                        'rgba(75, 192, 192, 0.7)',
+                        'rgba(153, 102, 255, 0.7)',
+                        'rgba(255, 159, 64, 0.7)'
+                    ],
+                    borderColor: [
+                        'rgba(255, 99, 132, 1)',
+                        'rgba(54, 162, 235, 1)',
+                        'rgba(255, 205, 86, 1)',
+                        'rgba(75, 192, 192, 1)',
+                        'rgba(153, 102, 255, 1)',
+                        'rgba(255, 159, 64, 1)'
+                    ],
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        position: 'top',
+                    }
+                }
+            }
+        });
+    }
+    
+    // Spark UI button handler
+    $('#spark-ui-btn, #spark-ui-link').on('click', function(e) {
+        e.preventDefault();
+        window.open('/spark-ui', '_blank');
+    });
+});
+</script>
+{% endblock %}

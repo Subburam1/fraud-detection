@@ -1,0 +1,6 @@
+user_id,ip_address,device_type,ad_id,click_timestamp,click_duration_sec,number_of_clicks_last_1_hour,location,browser_agent,referrer_domain
+user_001,192.168.1.100,Mobile,ad_001,2025-11-26T10:30:43.288271,5,15,New York,Chrome,google.com
+user_002,192.168.1.101,Desktop,ad_002,2025-11-26T11:45:43.288271,2,35,London,Safari,facebook.com
+user_003,192.168.1.102,Tablet,ad_003,2025-11-26T12:15:43.288271,4,25,Tokyo,Edge,twitter.com
+user_004,192.168.1.103,Mobile,ad_004,2025-11-26T13:20:43.288271,10,8,Sydney,Chrome,linkedin.com
+user_005,192.168.1.104,Desktop,ad_005,2025-11-26T14:35:43.288271,3,42,Berlin,Firefox,google.com
